@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "public": "deploy",
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+  }
+}

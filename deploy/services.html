@@ -1,0 +1,356 @@
+<!-- resources/views/welcome.blade.php -->
+
+
+
+
+
+<!-- resources/views/layouts/app.blade.php -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="robots" content="index, follow">
+    <meta name="csrf-token" content="9I5lvbtATlDZELER8uTDAM65zElull7rsPAvRuAe">
+    <meta name="keywords" content="cellular, wireless, network, switch, routing, database">
+    <meta name="title" content="Welcome to 3D Cellular - 3d-cellular.com">
+    <meta name="description"
+        content="3D Cellular is committed to developing the best and most current automation software for today's evolving mobile telecommunications networks.">
+    <meta name="generator" content="Joomla! 1.5 - Open Source Content Management">
+    <!-- <title>Welcome to 3D Cellular - 3d-cellular.com</title> -->
+   <title>Services - 3d-cellular.com</title>
+
+    <link href="/public/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/public/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/css/fonts.css">
+    <link rel="stylesheet" href="/public/css/style.css">
+     <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+     
+ 
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-5">
+                    <div class="logo">
+                        <a href="/home">
+                            <img src="/public/images/logo.png" class="img-fluid" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-8 col-7">
+                    <div class="QuickLink">
+                         <ul id="mainlevel1">
+                            <li>
+                                <select id="sellang" name="sellang" class="sel" onchange="changeLanguage(this)">
+                                   <option value="english_site">English</option>
+                                     <option value="french_site" >French</option>
+                                    
+                                </select>
+                            </li>
+                        </ul> 
+                        <ul id="mainlevel">
+                            <li>
+                                <a href="/careers" class="mainlevel">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us" class="mainlevel">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mainNavv">
+                        <nav class="navbar navbar-expand-lg navbar-light">
+                            <a class="navbar-brand" href="#">Navbar</a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <button class="close-toggler" type="button" data-toggle="offcanvas">
+                                    <span>
+                                        <i class="far fa-times" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                                <ul class="navbar-nav mr-auto">
+                                    <li class="nav-item active">
+                                        <a class="nav-link" href="/home"> Home </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/product-overview"> Products <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                             <li>
+                                                <a href="/advance-oss-ribbon">Advance OSS for Ribbon
+                                                    Virtual SR &amp; SBC</a>
+                                            </li>
+                                           
+                                            <li>
+                                                <a href="/advance-oss">Advance OSS for Oracle SR &amp;
+                                                    SBC</a>
+                                            </li>
+                                            
+                                            <li>
+                                                <a href="/atas">Advance TAS Audit System</a>
+                                            </li>
+                                            <li>
+                                                <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/lerg-view-tool">LERG View Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/digit-translation-tool">Digit Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/roam-translation-tool">Roam Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/media-gateway-tool">Media Gateway Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/mass-update-tool">Mass Update Tool</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/services"> Services <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li>
+                                                <a href="/audit-services">Audit Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/custom-application-services">Custom Application
+                                                    Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-database-maintenance">Cellular
+                                                    Database
+                                                    Maintenance</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-network-consulting">Cellular Network
+                                                    Consulting</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/support"> Support </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/company-profile"> About Us <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li><a href="/company-profile">Company Profile</a></li>
+                                            <li><a href="/company-philosophy">Company Philosophy</a>
+                                            </li>
+                                            <li><a href="/company-history">Company History</a></li>
+                                            <li><a href="/media-files">Media</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+            <section class="bannersec p-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-md-8">
+                    <div class="bannrimg">
+                        <img src="/public/images/banner1.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="VideoRight">
+                        <div class="SearchBox">
+                            <!-- resources/views/common/search_box.blade.php -->
+
+                        </div>
+                         
+                          <div class="ShadowBoxDark">
+                            <!-- <div class="ShadowBoxDark"> -->
+    <h2>
+        <a href="/contact-us" target="_self">Request a free demonstration</a>
+    </h2>
+    <div class="linkks">
+        <a href="/contact-us" target="_self">Sign up for a live Web demonstration of
+            3D
+            Cellular's
+            Wireless Automation Tools, tailored to your needs and availability.</a>
+    </div>
+<!-- </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contentBox">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="contentLeft">
+                        <h2 class="mb-0">Services </h2>
+                        <p>&nbsp;</p>
+                         <p>At 3D Cellular we care about our customer relationships. We understand that our job is just beginning when you decide to take advantage of our software tools.</p>
+                        <p>We are dedicated to making your professional life easier. The service we offer you is based on our extensive knowledge: knowledge of the job you have to do on a day-to-day basis, knowledge of your industry, and knowledge of the vast capabilities of our products.</p>
+                        <p>We expect our customers to call upon us to fine-tune and customize our products to suit your systems. At 3D Cellular we are prepared to do this work for you according to your timeline. We understand your industry is a 24/7 business.</p>
+                        <p>You can be confident that 3D Cellular will be here for short- or long-term solutions, customer support and your future growth.</p>
+                        <ul>
+                        <li><a href="/custom-application-services" target="_self">Custom Application Services</a></li>
+                        <li><a href="/cellular-database-maintenance" target="_self">Cellular Database Maintenance</a></li>
+                        <li><a href="/cellular-network-consulting" target="_self">Cellular Network Consulting</a></li>
+                        </ul>
+                    </div>
+                   
+                </div>
+                <div class="col-lg-4">
+                    <div class="contentRight">
+                        <div class="contentRightBoxx">
+                            <h2>Wireless Automation Tools</h2>
+<ul class="linklistt">
+    <li>
+        <a href="/advance-oss-ribbon">Advance OSS for Ribbon Virtual SR &amp; SBC</a>
+    </li>
+    <li>
+        <a href="/advance-oss">Advance OSS for Oracle SR &amp; SBC</a>
+    </li>
+    
+    <li>
+        <a href="/atas">Advance TAS Audit System</a>
+    </li>
+    
+    
+    <li>
+        <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+    </li>
+    <li>
+        <a href="/lerg-view-tool">LERG View Tool</a>
+    </li>
+    <li>
+        <a href="/digit-translation-tool">Digit Translation Tool</a>
+    </li>
+    <li>
+        <a href="/roam-translation-tool">Roam Translation Tool</a>
+    </li> 
+    <li>
+        <a href="/media-gateway-tool">Media Gateway Tool</a>
+    </li>
+    <li>
+        <a href="/mass-update-tool">Mass Update Tool</a>
+    </li>
+</ul>
+                        </div>
+                        <div class="contentRightBoxx">
+                            <h2>Our Services</h2>
+<ul class="linklistt">
+    <!-- <li>
+        <a href="/audit-services">Audit Services</a>
+    </li> -->
+    <li>
+        <a href="/custom-application-services">Custom Application Services</a>
+    </li>
+    <li>
+        <a href="/cellular-database-maintenance">Cellular Database Maintenance</a>
+    </li>
+    <li>
+        <a href="/cellular-network-consulting">Cellular Network Consulting</a>
+    </li>
+</ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="CopyMsg">© 3D Cellular. All rights reserved.</div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="navvfot">
+                        <ul>
+                            <li>
+                                <a href="/home">Home</a>
+                            </li>
+                            <li>
+                                <a href="/product-overview">Products</a>
+                            </li>
+                            <li>
+                                <a href="/services">Services</a>
+                            </li>
+                            <li>
+                                <a href="/support">Support</a>
+                            </li>
+                            <li>
+                                <a href="/company-profile">About Us</a>
+                            </li>
+                            <li>
+                                <a href="/careers">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+     <script src="/public/js/bootstrap.bundle.min.js"></script>
+    <script src="/public/js/script.js"></script>
+        <script>
+  function changeLanguage(select) {
+        var selectedOption = select.value;
+
+        // Add your logic based on the selected option value
+        switch (selectedOption) {
+            case 'french_site':
+                // Your logic for the French option
+                window.location.href="/accueil";
+                break;
+            // Add more cases as needed
+
+            default:
+                // Default case, maybe for the English option
+                console.log('Default option selected');
+                 window.location.href="/home";
+                break;
+        }
+    }
+</script>
+ </body>
+
+</html>

@@ -1,0 +1,1052 @@
+<!-- resources/views/welcome.blade.php -->
+
+
+
+
+
+<!-- resources/views/layouts/app.blade.php -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="robots" content="index, follow">
+    <meta name="csrf-token" content="c3eALENQfrD3KJ2Ar7wZiYVbDl6zNWXGWMvW3h44">
+    <meta name="keywords" content="cellular, wireless, network, switch, routing, database">
+    <meta name="title" content="Welcome to 3D Cellular - 3d-cellular.com">
+    <meta name="description"
+        content="3D Cellular is committed to developing the best and most current automation software for today's evolving mobile telecommunications networks.">
+    <meta name="generator" content="Joomla! 1.5 - Open Source Content Management">
+    <!-- <title>Welcome to 3D Cellular - 3d-cellular.com</title> -->
+   <title>Digit Translation Tool - 3d-cellular.com</title>
+
+    <link href="/public/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/public/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/css/fonts.css">
+    <link rel="stylesheet" href="/public/css/style.css">
+     <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+     
+ 
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-5">
+                    <div class="logo">
+                        <a href="/home">
+                            <img src="/public/images/logo.png" class="img-fluid" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-8 col-7">
+                    <div class="QuickLink">
+                         <ul id="mainlevel1">
+                            <li>
+                                <select id="sellang" name="sellang" class="sel" onchange="changeLanguage(this)">
+                                   <option value="english_site">English</option>
+                                     <option value="french_site" >French</option>
+                                    
+                                </select>
+                            </li>
+                        </ul> 
+                        <ul id="mainlevel">
+                            <li>
+                                <a href="/careers" class="mainlevel">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us" class="mainlevel">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mainNavv">
+                        <nav class="navbar navbar-expand-lg navbar-light">
+                            <a class="navbar-brand" href="#">Navbar</a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <button class="close-toggler" type="button" data-toggle="offcanvas">
+                                    <span>
+                                        <i class="far fa-times" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                                <ul class="navbar-nav mr-auto">
+                                    <li class="nav-item active">
+                                        <a class="nav-link" href="/home"> Home </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/product-overview"> Products <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                             <li>
+                                                <a href="/advance-oss-ribbon">Advance OSS for Ribbon
+                                                    Virtual SR &amp; SBC</a>
+                                            </li>
+                                           
+                                            <li>
+                                                <a href="/advance-oss">Advance OSS for Oracle SR &amp;
+                                                    SBC</a>
+                                            </li>
+                                            
+                                            <li>
+                                                <a href="/atas">Advance TAS Audit System</a>
+                                            </li>
+                                            <li>
+                                                <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/lerg-view-tool">LERG View Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/digit-translation-tool">Digit Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/roam-translation-tool">Roam Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/media-gateway-tool">Media Gateway Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/mass-update-tool">Mass Update Tool</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/services"> Services <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li>
+                                                <a href="/audit-services">Audit Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/custom-application-services">Custom Application
+                                                    Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-database-maintenance">Cellular
+                                                    Database
+                                                    Maintenance</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-network-consulting">Cellular Network
+                                                    Consulting</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/support"> Support </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/company-profile"> About Us <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li><a href="/company-profile">Company Profile</a></li>
+                                            <li><a href="/company-philosophy">Company Philosophy</a>
+                                            </li>
+                                            <li><a href="/company-history">Company History</a></li>
+                                            <li><a href="/media-files">Media</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+            <section class="bannersec p-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-md-8">
+                    <div class="bannrimg">
+                        <img src="/public/images/banner3.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="VideoRight">
+                        <div class="SearchBox">
+                            <!-- resources/views/common/search_box.blade.php -->
+
+                        </div>
+                      
+                         <div class="ShadowBoxDark">
+                            <!-- <div class="ShadowBoxDark"> -->
+    <h2>
+        <a href="/contact-us" target="_self">Request a free demonstration</a>
+    </h2>
+    <div class="linkks">
+        <a href="/contact-us" target="_self">Sign up for a live Web demonstration of
+            3D
+            Cellular's
+            Wireless Automation Tools, tailored to your needs and availability.</a>
+    </div>
+<!-- </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <section class="contentBox">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-8">
+              <div class="contentLeft">
+                <h2 class="mb-0">Digit Translation Tool </h2>
+                <p>
+                  <em>Translation management simplified</em>
+                </p>
+                <p>Imagine being able to specify where every number on your system actually lives. That is exactly what 3D Cellular's Digit Translation Tool (DTT) can do for you. By processing more calls to the correct switches, DTT will vastly improve efficiency when viewing wireless databases for one or more systems.</p>
+                <p>DTT allows for mass viewing, interrelationship searches, auditing and editing of routing databases. Troubleshooting is easier especially with the Audit feature that finds missing or incorrect form interrelationships.</p>
+                <p>The DTT has undergone more than 20 years of real-world implementation. Database conversions to and from all industry standard databases, such as Lucent, Nortel, Ericsson and Nokia, have been fully tested and proven to work flawlessly in real-world applications.</p>
+                <h6>Top DTT Features</h6>
+                <ul>
+                  <li>
+                    <strong>LERG Wizard </strong>updates routing tables in minutes from the LERG CD
+                  </li>
+                  <li>
+                    <strong>Trace</strong> displays routing database interrelationships
+                  </li>
+                  <li>
+                    <strong>Scheduler</strong> precisely schedules switch updates
+                  </li>
+                  <li>
+                    <strong>Clone</strong> copies routing records &amp; downloads script to multiple switches
+                  </li>
+                  <li>
+                    <strong>View LERG</strong> databases in separate windows to query, sort and print
+                  </li>
+                  <li>
+                    <strong>Audit</strong> finds missing or incorrect routing interrelationships
+                  </li>
+                  <li>
+                    <strong>Update Routings</strong> compares all routings against the LERG database and updates
+                  </li>
+                </ul>
+                <p>&nbsp;</p>
+                <h5>3D Cellular Automation Tool Solutions</h5>
+                <p>&nbsp;</p>
+                <h6>Automatic LERG Update</h6>
+                <p>&nbsp;</p>
+                <ul>
+                  <li>3D Cellular's Digit Translation Tool (DTT) imports monthly LERG data and combines it with the numbering database tables (Dplan, Hnpacode, ANBSP, etc.) used by wireless system providers.</li>
+                  <li>The Digit Translation Tool uses a Graphical User Interface that allows point and click functionality and automation not available in any other telecom system.</li>
+                  <li>Each switch can be configured with a Local Calling Area and automatic LERG updates can be scheduled, streamlining workloads for engineers.</li>
+                  <li>The Digit Translation Tool allows for audits and updates. It automatically creates scripts and undo scripts so systems are easily kept up-to-date.</li>
+                </ul>
+                <p>&nbsp;</p>
+                <h6>Least Cost Routing (LCR) Feature</h6>
+                <ul>
+                  <li>3D Cellular's Digit Translation Tool has the unique ability to combine LERG data with switch data. This allows for simple configuration of Least Cost Routing (LCR).</li>
+                  <li>A pre-LCR audit is performed to allow corrective action for obvious errors. No configuration is needed for the pre-LCR audit.</li>
+                  <li>The Digit Translation Tool is then used to automate LCR. A yearly CLLI and route verification is the only maintenance required.</li>
+                  <li>The Digit Translation Tool uses audits to find any discrepancies in Dplan/Tree entries. Scripts are automatically generated and engineers can evaluate and execute these easily and efficiently.</li>
+                  <li>3D Cellular's Digit Translation Tool is available for Alcatel-Lucent, Nortel, Ericsson and Nokia switches.</li>
+                </ul>
+                <p>&nbsp;</p>
+                <h6>Key Benefits</h6>
+                <ul>
+                  <li>Automated LERG updates and LCR features save valuable time.</li>
+                  <li>Automatic Script generation maximizes accuracy.</li>
+                  <li>Ease-of-use allows engineers greater productivity.</li>
+                  <li>Modern software capabilities, features and an advanced interface improve reliable wireless services.</li>
+                  <li>The flexibility and adaptability of 3D Cellular Automation Tools allows our software updates to remain current with on-going changes in wireless telecommunications systems.</li>
+                </ul>
+                <p>&nbsp;</p>
+                <p>&nbsp;</p>
+                <table class="dataTable" style="width: 100%;" border="0" cellspacing="0" cellpadding="0">
+                  <tbody>
+                    <tr>
+                      <th colspan="9" scope="col">Alcatel-Lucent Tables*</th>
+                    </tr>
+                  </tbody>
+                  <tbody>
+                    <tr>
+                      <td>CCO</td>
+                      <td>CEQFACE</td>
+                      <td>DN2E</td>
+                      <td>DNMOD</td>
+                      <td>DPLAN</td>
+                      <td>DPVACANT</td>
+                      <td>DXDRTE</td>
+                      <td>ECP</td>
+                    </tr>
+                    <tr>
+                      <td>FAFPRINT</td>
+                      <td>FCI</td>
+                      <td>FRAUD</td>
+                      <td>FSCODE</td>
+                      <td>IDDD</td>
+                      <td>ITG</td>
+                      <td>IVC</td>
+                      <td>IVT</td>
+                    </tr>
+                    <tr>
+                      <td>LTG</td>
+                      <td>NTG</td>
+                      <td>PN</td>
+                      <td>RLS</td>
+                      <td>START</td>
+                      <td>SWITCH</td>
+                      <td>TAMAP</td>
+                      <td>TGL</td>
+                    </tr>
+                    <tr>
+                      <td>TONE</td>
+                      <td>
+                        <span>&nbsp;</span>
+                      </td>
+                      <td>
+                        <span>&nbsp;</span>
+                      </td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p>&nbsp;</p>
+                <table class="dataTable" style="width: 100%;" border="0" cellspacing="0" cellpadding="0">
+                  <tbody>
+                    <tr>
+                      <th colspan="8">Ericsson Tables*</th>
+                    </tr>
+                  </tbody>
+                  <tbody>
+                    <tr>
+                      <td>ANASP</td>
+                      <td>ANBSP</td>
+                      <td>ANCSP</td>
+                      <td>ANDSP</td>
+                      <td>ANESP</td>
+                      <td>ANGSP</td>
+                      <td>ANMSP</td>
+                      <td>ANRSP</td>
+                    </tr>
+                    <tr>
+                      <td>ANTSP</td>
+                      <td>ARLDP</td>
+                      <td>C7BPP</td>
+                      <td>C7GCP</td>
+                      <td>C7GSP</td>
+                      <td>C7LTP</td>
+                      <td>C7NCP</td>
+                      <td>C7RSP</td>
+                    </tr>
+                    <tr>
+                      <td>C7SPP</td>
+                      <td>C7SSP</td>
+                      <td>CACAP</td>
+                      <td>CACLP</td>
+                      <td>CHASP</td>
+                      <td>CHCSP</td>
+                      <td>CHISP</td>
+                      <td>CHSSP</td>
+                    </tr>
+                    <tr>
+                      <td>CHTSP</td>
+                      <td>DBTSP</td>
+                      <td>EAASP</td>
+                      <td>EXDEP</td>
+                      <td>EXEMP</td>
+                      <td>EXROP</td>
+                      <td>GDCOP</td>
+                      <td>GMHWP</td>
+                    </tr>
+                    <tr>
+                      <td>HGAPP</td>
+                      <td>HGEPP</td>
+                      <td>HGEQP</td>
+                      <td>HGFSP</td>
+                      <td>HGNSP</td>
+                      <td>HGPPP</td>
+                      <td>HGRCP</td>
+                      <td>HGSPP</td>
+                    </tr>
+                    <tr>
+                      <td>HGXAP</td>
+                      <td>HRDINV</td>
+                      <td>IHALP</td>
+                      <td>IHCOP</td>
+                      <td>IHRDP</td>
+                      <td>IHSLP</td>
+                      <td>IHSTP</td>
+                      <td>IOCTP</td>
+                    </tr>
+                    <tr>
+                      <td>IOTAP</td>
+                      <td>IOTGP</td>
+                      <td>IOUAP</td>
+                      <td>IOUGP</td>
+                      <td>LAEIP</td>
+                      <td>LAFBP</td>
+                      <td>LASIP</td>
+                      <td>M3ASP</td>
+                    </tr>
+                    <tr>
+                      <td>M3RSP</td>
+                      <td>MGAAP</td>
+                      <td>MGCAP</td>
+                      <td>MGCCP</td>
+                      <td>MGCVP</td>
+                      <td>MGEAP</td>
+                      <td>MGEPP</td>
+                      <td>MGISP</td>
+                    </tr>
+                    <tr>
+                      <td>MGLAP</td>
+                      <td>MGNMP</td>
+                      <td>MGOCP</td>
+                      <td>MGRIP</td>
+                      <td>MGRLP</td>
+                      <td>MGRNP</td>
+                      <td>MGRRP</td>
+                      <td>MGRSP</td>
+                    </tr>
+                    <tr>
+                      <td>MGTCP</td>
+                      <td>MGTEP</td>
+                      <td>MTCOP</td>
+                      <td>NRGGP</td>
+                      <td>NRGWP</td>
+                      <td>NTCOP</td>
+                      <td>PCECP</td>
+                      <td>PCORP</td>
+                    </tr>
+                    <tr>
+                      <td>PNASP</td>
+                      <td>PNBSP</td>
+                      <td>S7GCP</td>
+                      <td>S7RSP</td>
+                      <td>S7STP</td>
+                      <td>SAAEP</td>
+                      <td>SHEPP</td>
+                      <td>SHRSP</td>
+                    </tr>
+                    <tr>
+                      <td>TRRGP</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p>&nbsp;</p>
+                <table class="dataTable" style="width: 100%;" border="0" cellspacing="0" cellpadding="0">
+                  <tbody>
+                    <tr>
+                      <th colspan="7">Huawei Tables*</th>
+                    </tr>
+                  </tbody>
+                  <tbody>
+                    <tr>
+                      <td>ACODE</td>
+                      <td>ACPOOL</td>
+                      <td>ACTOTT</td>
+                      <td>AIDNUMPRO</td>
+                      <td>AIETKC</td>
+                      <td>AIETG</td>
+                    </tr>
+                    <tr>
+                      <td>ARAFCALL</td>
+                      <td>AUSSIG</td>
+                      <td>BCUIDOFC</td>
+                      <td>BICCCICMDU</td>
+                      <td>BICCTG</td>
+                      <td>BILLCTRL</td>
+                    </tr>
+                    <tr>
+                      <td>BILLPROC</td>
+                      <td>BLLUTCTL</td>
+                      <td>BNTHDIDX</td>
+                      <td>BSC</td>
+                      <td>CALLPRICHK</td>
+                      <td>CALLSRC</td>
+                    </tr>
+                    <tr>
+                      <td>CAPIFADPT</td>
+                      <td>CASTG</td>
+                      <td>CASTKC</td>
+                      <td>CATICVT</td>
+                      <td>CATOCVT</td>
+                      <td>CAUSECHG</td>
+                    </tr>
+                    <tr>
+                      <td>CAUSETONE</td>
+                      <td>CCG</td>
+                      <td>CDBFUNC</td>
+                      <td>CFPRO</td>
+                      <td>CHGANA</td>
+                      <td>CHKIMEICFG</td>
+                    </tr>
+                    <tr>
+                      <td>CHKIMEICTRL</td>
+                      <td>CICINFO</td>
+                      <td>CLCRPRO</td>
+                      <td>CLDGRP</td>
+                      <td>CLDPREANA</td>
+                      <td>CLICRTANA</td>
+                    </tr>
+                    <tr>
+                      <td>CLICRTPRO</td>
+                      <td>CLDPREANA</td>
+                      <td>CLILMTANA</td>
+                      <td>CLIPRO</td>
+                      <td>CLKMODE</td>
+                      <td>CLKSRC</td>
+                    </tr>
+                    <tr>
+                      <td>CLLLPCTRL</td>
+                      <td>CLRDSG</td>
+                      <td>CNACLD</td>
+                      <td>CNACLR</td>
+                      <td>CODECCFG</td>
+                      <td>CPUTHD</td>
+                    </tr>
+                    <tr>
+                      <td>CSIDNC</td>
+                      <td>CST</td>
+                      <td>CVTCAU</td>
+                      <td>DCDX</td>
+                      <td>DESTCODE</td>
+                      <td>DGTMAP</td>
+                    </tr>
+                    <tr>
+                      <td>DHWM</td>
+                      <td>DNC</td>
+                      <td>DNSETDM</td>
+                      <td>DNSRVIDX</td>
+                      <td>DTMFANA</td>
+                      <td>EA</td>
+                    </tr>
+                    <tr>
+                      <td>EPICFG</td>
+                      <td>ESG</td>
+                      <td>FAILSP</td>
+                      <td>FCSB</td>
+                      <td>FECFG</td>
+                      <td>FRM</td>
+                    </tr>
+                    <tr>
+                      <td>GAC</td>
+                      <td>GBILLCTRL</td>
+                      <td>GLBTDM</td>
+                      <td>h548LNK</td>
+                      <td>HDOVPROC</td>
+                      <td>HLRHTRCTRL</td>
+                    </tr>
+                    <tr>
+                      <td>HTRCFG</td>
+                      <td>IDPNPRO</td>
+                      <td>IMHSUFFIX</td>
+                      <td>IMSIBITANA</td>
+                      <td>IMSIGT</td>
+                      <td>INCLRIDX</td>
+                    </tr>
+                    <tr>
+                      <td>INFLPRO</td>
+                      <td>INNUMPREPRO</td>
+                      <td>INOFFMSC</td>
+                      <td>INORICLDIDX</td>
+                      <td>INSATTR</td>
+                      <td>ITDPCFG</td>
+                    </tr>
+                    <tr>
+                      <td>LAIGCI</td>
+                      <td>LAISAI</td>
+                      <td>LANKIND</td>
+                      <td>LBTMR</td>
+                      <td>LICALMPARA</td>
+                      <td>LKINDCHG</td>
+                    </tr>
+                    <tr>
+                      <td>LKINDPOS</td>
+                      <td>LOCALSRV</td>
+                      <td>LOCCFG</td>
+                      <td>LOCHLR</td>
+                      <td>LSS</td>
+                      <td>M2LKS</td>
+                    </tr>
+                    <tr>
+                      <td>M2LNK</td>
+                      <td>MAPACCFG</td>
+                      <td>MAPIFNP</td>
+                      <td>MAPPARA</td>
+                      <td>MARLATION</td>
+                      <td>MASI</td>
+                    </tr>
+                    <tr>
+                      <td>MAXT</td>
+                      <td>MGW</td>
+                      <td>MHPREFIX</td>
+                      <td>MINIFLEXPAR</td>
+                      <td>MSCINFO</td>
+                      <td>MSFP</td>
+                    </tr>
+                    <tr>
+                      <td>MSISDNHOME</td>
+                      <td>MSRNCTR</td>
+                      <td>MSRNTYP</td>
+                      <td>MVNOLMT</td>
+                      <td>N7DSP</td>
+                      <td>N7LKS</td>
+                    </tr>
+                    <tr>
+                      <td>N7RT</td>
+                      <td>N7TG</td>
+                      <td>N7TKC</td>
+                      <td>N7LKS</td>
+                      <td>NACODE</td>
+                      <td>NAEACIC</td>
+                    </tr>
+                    <tr>
+                      <td>NCODE</td>
+                      <td>NCSICFG</td>
+                      <td>NMOGAP</td>
+                      <td>NONDCDIALANA</td>
+                      <td>OFC</td>
+                      <td>OFCMGW</td>
+                    </tr>
+                    <tr>
+                      <td>OFI</td>
+                      <td>OP</td>
+                      <td>OUTCLRIDX</td>
+                      <td>OUTNUMPREPRO</td>
+                      <td>OUTORICLDIDX</td>
+                      <td>PCMPORT</td>
+                    </tr>
+                    <tr>
+                      <td>PDBALMTHD</td>
+                      <td>PFXPRO</td>
+                      <td>PGCTRL</td>
+                      <td>POOLINFO</td>
+                      <td>PRATG</td>
+                      <td>PRATKC</td>
+                    </tr>
+                    <tr>
+                      <td>PRICHKORICLDIDX</td>
+                      <td>PUBPRM</td>
+                      <td>PVCLNK</td>
+                      <td>QOSPARA</td>
+                      <td>RANMGW</td>
+                      <td>RBTCTRL</td>
+                    </tr>
+                    <tr>
+                      <td>RT</td>
+                      <td>REDRCTANA</td>
+                      <td>RESTONOFC</td>
+                      <td>RTANA</td>
+                      <td>SBFCLEVEL</td>
+                      <td>SCCPDSP</td>
+                    </tr>
+                    <tr>
+                      <td>SCCPGT</td>
+                      <td>SCCPGTG</td>
+                      <td>SCCPLDSH</td>
+                      <td>SCCPSSN</td>
+                      <td>SCPINFO</td>
+                      <td>SCPPARA</td>
+                    </tr>
+                    <tr>
+                      <td>SCTPPARA</td>
+                      <td>SCTPTHD</td>
+                      <td>SECPOLICY</td>
+                      <td>SHF</td>
+                      <td>SIPTG</td>
+                      <td>SPA</td>
+                    </tr>
+                    <tr>
+                      <td>SPCLDN</td>
+                      <td>SRT</td>
+                      <td>SRVCHK</td>
+                      <td>SRVNODE</td>
+                      <td>SRVNUM</td>
+                      <td>SSNSRV</td>
+                    </tr>
+                    <tr>
+                      <td>SSPCAPA</td>
+                      <td>SUPERRT</td>
+                      <td>TDPAC</td>
+                      <td>TGLD</td>
+                      <td>TGLDIDX</td>
+                      <td>TIMER</td>
+                    </tr>
+                    <tr>
+                      <td>TKC</td>
+                      <td>TKCON</td>
+                      <td>TKTEST</td>
+                      <td>TMDNC</td>
+                      <td>TMIDX</td>
+                      <td>TONECFG</td>
+                    </tr>
+                    <tr>
+                      <td>TRIPCF</td>
+                      <td>TZ</td>
+                      <td>UNILNK</td>
+                      <td>USRVPROC</td>
+                      <td>UTRCCFG</td>
+                      <td>VCICR</td>
+                    </tr>
+                    <tr>
+                      <td>VLRCFG</td>
+                      <td>VPCFN</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p>&nbsp;</p>
+                <table class="dataTable" style="width: 100%;" border="0" cellspacing="0" cellpadding="0">
+                  <tbody>
+                    <tr>
+                      <th colspan="9">Nokia Tables*</th>
+                    </tr>
+                  </tbody>
+                  <tbody>
+                    <tr>
+                      <td>ZCEL</td>
+                      <td>ZCFI</td>
+                      <td>ZCLI</td>
+                      <td>ZCPI</td>
+                      <td>ZCTI</td>
+                      <td>ZCWI</td>
+                      <td>ZCWQ</td>
+                      <td>ZEDB</td>
+                      <td>ZEDO</td>
+                    </tr>
+                    <tr>
+                      <td>ZEIO</td>
+                      <td>ZELO</td>
+                      <td>ZEPO</td>
+                      <td>ZJUI</td>
+                      <td>ZJUQ</td>
+                      <td>ZMXO</td>
+                      <td>ZMXP</td>
+                      <td>ZNAI</td>
+                      <td>ZNAX</td>
+                    </tr>
+                    <tr>
+                      <td>ZNBI</td>
+                      <td>ZNEL</td>
+                      <td>ZNHI</td>
+                      <td>ZOCJ</td>
+                      <td>ZOPP</td>
+                      <td>ZRCI</td>
+                      <td>ZRIA</td>
+                      <td>ZRIH-ZRII</td>
+                      <td>ZRIL-NDEST</td>
+                    </tr>
+                    <tr>
+                      <td>ZRIL-NSDEST</td>
+                      <td>ZRKI</td>
+                      <td>ZRNI</td>
+                      <td>ZRPI</td>
+                      <td>ZRQI</td>
+                      <td>ZRQQ</td>
+                      <td>ZRRI</td>
+                      <td>ZRUI</td>
+                      <td>ZRVI</td>
+                    </tr>
+                    <tr>
+                      <td>ZRWI</td>
+                      <td>ZRWO</td>
+                      <td>ZRXI</td>
+                      <td>ZWVI</td>
+                      <td>ZWVJ</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p>&nbsp;</p>
+                <table class="dataTable" style="width: 100%;" border="0" cellspacing="0" cellpadding="0">
+                  <tbody>
+                    <tr>
+                      <th colspan="7">Nortel Tables*</th>
+                    </tr>
+                  </tbody>
+                  <tbody>
+                    <tr>
+                      <td>AMCODE</td>
+                      <td>AMHEAD</td>
+                      <td>C7RTESET</td>
+                      <td>C7TRKMEM</td>
+                      <td>CCTR</td>
+                      <td>CDMACELL</td>
+                      <td>CDMAPART</td>
+                    </tr>
+                    <tr>
+                      <td>CELLCUST</td>
+                      <td>CELLINV</td>
+                      <td>CLLI</td>
+                      <td>CLSVSCRC</td>
+                      <td>DIGMAN</td>
+                      <td>DNHLRRTE</td>
+                      <td>DNROUTE</td>
+                    </tr>
+                    <tr>
+                      <td>EXTCID</td>
+                      <td>FACODE</td>
+                      <td>FARTE</td>
+                      <td>FNPACODE</td>
+                      <td>FRTEREF</td>
+                      <td>HNPACODE</td>
+                      <td>HNPARTEREF</td>
+                    </tr>
+                    <tr>
+                      <td>ICRMINV</td>
+                      <td>ISUPDEST</td>
+                      <td>LATAXLA</td>
+                      <td>LCASCRCN</td>
+                      <td>MSACON</td>
+                      <td>MSCIDRTE</td>
+                      <td>MSERVE</td>
+                    </tr>
+                    <tr>
+                      <td>MTXRTOPT</td>
+                      <td>OCCINFO</td>
+                      <td>OFCAUT</td>
+                      <td>OFCCODE</td>
+                      <td>OFCENG</td>
+                      <td>OFCOPT</td>
+                      <td>OFCRTE</td>
+                    </tr>
+                    <tr>
+                      <td>OFCSTD</td>
+                      <td>OFCVAR</td>
+                      <td>OFR2</td>
+                      <td>OFR3</td>
+                      <td>OFR4</td>
+                      <td>OFRT</td>
+                      <td>OI2CUST</td>
+                    </tr>
+                    <tr>
+                      <td>PARTDATA</td>
+                      <td>PFXTREAT</td>
+                      <td>PORTDNS</td>
+                      <td>POSITION</td>
+                      <td>PRETNAME</td>
+                      <td>PXCODE</td>
+                      <td>PXHEAD</td>
+                    </tr>
+                    <tr>
+                      <td>PXRTE</td>
+                      <td>RATEAREA</td>
+                      <td>RTEREF</td>
+                      <td>SERVCHNG</td>
+                      <td>STDPARTCT</td>
+                      <td>SYSCON</td>
+                      <td>TLDNPOOL</td>
+                    </tr>
+                    <tr>
+                      <td>TMTCNTL</td>
+                      <td>TRKGRP</td>
+                      <td>TRKMEM</td>
+                      <td>TRKSGRP</td>
+                      <td>WINTDB</td>
+                      <td>XLAPLAN</td>
+                      <td>&nbsp;</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p>
+                  <em>&nbsp;</em>
+                </p>
+                <p>
+                  <em>* Database Compatibility: Access, SQL Server, Oracle </em>
+                </p>
+                <p>&nbsp;&nbsp;</p>
+                <h6>Find Out More</h6>
+                <ul class="servLink">
+                  <li>
+                    <a href="#" target="_self">Sample Tasks:</a> Take a look at some of the tasks that are commonly performed with the Digit Translation Tool.
+                  </li>
+                  <li>
+                    <a href="#">Screenshots:</a> View select images from the Digit Translation Tool's intuitive and user-friendly GUI interface.&nbsp;
+                  </li>
+                </ul>
+                <p>&nbsp;</p>
+                <h5>Recommended 3D Cellular DTT Server available*</h5>
+                <ul>
+                  <li>Intel® Xeon™ Dual Core processor 2.7.0GHz</li>
+                  <li>4 GB, DDR2, 400MHZ RAM</li>
+                  <li>500 GB Hard Drive</li>
+                  <li>2 x Gigabit Network Adapter</li>
+                  <li>Windows Server® 2008 R2, Standard Edition</li>
+                  <li>SQL Server Standard Edition 2005, Win32, English</li>
+                </ul>
+                <p>
+                  <br>* Server must have LAN access to all of your switches and be able to ping each system with which you want DTT to interface.
+                </p>
+                <br>
+                <br>
+                <h5>Digit Translation Tool for Advanced Mobile Switch Configuration</h5>
+                <p>3D Cellular's Digit Translation Tool is a multi-vendor solution to manage mobile switch configuration. It helps to optimize your mobile network, leading to greater customer satisfaction, increased productivity and substantial cost-savings. This video gives an overview of the Digit Translation Tool, including the powerful audits and other features that allow you to analyze configuration data and proactively identify network issues before customers are affected.</p>
+                <br>
+                <iframe width="100%" src="https://www.youtube.com/embed/xGJWGi_pmQE" frameborder="0" allowfullscreen="" data-ruffle-polyfilled=""></iframe>
+                <br>
+                <br>
+                <h5>MSC Data Collection Challenges</h5>
+                <p>Each year, mobile networks lose many thousands of working hours dealing with repetitive and time-consuming tasks that can be easily automated using 3D Cellular tools. 3D Cellular solves the problem by providing an automated data collection process that runs reliably, every day. Engineers can access data with a single click of the mouse, freeing them to work on more important tasks.</p>
+                <br>
+                <iframe width="100%" src="https://www.youtube.com/embed/Vh5Y_ePSfng" frameborder="0" allowfullscreen="" data-ruffle-polyfilled=""></iframe>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="contentRight">
+                <div class="contentRightBoxx">
+                   <h2>Wireless Automation Tools</h2>
+<ul class="linklistt">
+    <li>
+        <a href="/advance-oss-ribbon">Advance OSS for Ribbon Virtual SR &amp; SBC</a>
+    </li>
+    <li>
+        <a href="/advance-oss">Advance OSS for Oracle SR &amp; SBC</a>
+    </li>
+    
+    <li>
+        <a href="/atas">Advance TAS Audit System</a>
+    </li>
+    
+    
+    <li>
+        <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+    </li>
+    <li>
+        <a href="/lerg-view-tool">LERG View Tool</a>
+    </li>
+    <li>
+        <a href="/digit-translation-tool">Digit Translation Tool</a>
+    </li>
+    <li>
+        <a href="/roam-translation-tool">Roam Translation Tool</a>
+    </li> 
+    <li>
+        <a href="/media-gateway-tool">Media Gateway Tool</a>
+    </li>
+    <li>
+        <a href="/mass-update-tool">Mass Update Tool</a>
+    </li>
+</ul>
+                </div>
+                <div class="contentRightBoxx">
+                   <h2>Our Services</h2>
+<ul class="linklistt">
+    <!-- <li>
+        <a href="/audit-services">Audit Services</a>
+    </li> -->
+    <li>
+        <a href="/custom-application-services">Custom Application Services</a>
+    </li>
+    <li>
+        <a href="/cellular-database-maintenance">Cellular Database Maintenance</a>
+    </li>
+    <li>
+        <a href="/cellular-network-consulting">Cellular Network Consulting</a>
+    </li>
+</ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="CopyMsg">© 3D Cellular. All rights reserved.</div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="navvfot">
+                        <ul>
+                            <li>
+                                <a href="/home">Home</a>
+                            </li>
+                            <li>
+                                <a href="/product-overview">Products</a>
+                            </li>
+                            <li>
+                                <a href="/services">Services</a>
+                            </li>
+                            <li>
+                                <a href="/support">Support</a>
+                            </li>
+                            <li>
+                                <a href="/company-profile">About Us</a>
+                            </li>
+                            <li>
+                                <a href="/careers">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+     <script src="/public/js/bootstrap.bundle.min.js"></script>
+    <script src="/public/js/script.js"></script>
+        <script>
+  function changeLanguage(select) {
+        var selectedOption = select.value;
+
+        // Add your logic based on the selected option value
+        switch (selectedOption) {
+            case 'french_site':
+                // Your logic for the French option
+                window.location.href="/accueil";
+                break;
+            // Add more cases as needed
+
+            default:
+                // Default case, maybe for the English option
+                console.log('Default option selected');
+                 window.location.href="/home";
+                break;
+        }
+    }
+</script>
+ </body>
+
+</html>

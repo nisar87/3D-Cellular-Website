@@ -1,0 +1,501 @@
+<!-- resources/views/welcome.blade.php -->
+
+
+
+
+
+<!-- resources/views/layouts/app.blade.php -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="robots" content="index, follow">
+    <meta name="csrf-token" content="yE9D7b4PRQe5TSheMenp20t5eQdnBk53uDhE0tje">
+    <meta name="keywords" content="cellular, wireless, network, switch, routing, database">
+    <meta name="title" content="Welcome to 3D Cellular - 3d-cellular.com">
+    <meta name="description"
+        content="3D Cellular is committed to developing the best and most current automation software for today's evolving mobile telecommunications networks.">
+    <meta name="generator" content="Joomla! 1.5 - Open Source Content Management">
+    <!-- <title>Welcome to 3D Cellular - 3d-cellular.com</title> -->
+   <title>Enhanced LTE Tool - 3d-cellular.com</title>
+
+    <link href="/public/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/public/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/css/fonts.css">
+    <link rel="stylesheet" href="/public/css/style.css">
+     <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+     
+ 
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-5">
+                    <div class="logo">
+                        <a href="/home">
+                            <img src="/public/images/logo.png" class="img-fluid" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-8 col-7">
+                    <div class="QuickLink">
+                         <ul id="mainlevel1">
+                            <li>
+                                <select id="sellang" name="sellang" class="sel" onchange="changeLanguage(this)">
+                                   <option value="english_site">English</option>
+                                     <option value="french_site" >French</option>
+                                    
+                                </select>
+                            </li>
+                        </ul> 
+                        <ul id="mainlevel">
+                            <li>
+                                <a href="/careers" class="mainlevel">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us" class="mainlevel">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mainNavv">
+                        <nav class="navbar navbar-expand-lg navbar-light">
+                            <a class="navbar-brand" href="#">Navbar</a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <button class="close-toggler" type="button" data-toggle="offcanvas">
+                                    <span>
+                                        <i class="far fa-times" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                                <ul class="navbar-nav mr-auto">
+                                    <li class="nav-item active">
+                                        <a class="nav-link" href="/home"> Home </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/product-overview"> Products <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                             <li>
+                                                <a href="/advance-oss-ribbon">Advance OSS for Ribbon
+                                                    Virtual SR &amp; SBC</a>
+                                            </li>
+                                           
+                                            <li>
+                                                <a href="/advance-oss">Advance OSS for Oracle SR &amp;
+                                                    SBC</a>
+                                            </li>
+                                            
+                                            <li>
+                                                <a href="/atas">Advance TAS Audit System</a>
+                                            </li>
+                                            <li>
+                                                <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/lerg-view-tool">LERG View Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/digit-translation-tool">Digit Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/roam-translation-tool">Roam Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/media-gateway-tool">Media Gateway Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/mass-update-tool">Mass Update Tool</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/services"> Services <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li>
+                                                <a href="/audit-services">Audit Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/custom-application-services">Custom Application
+                                                    Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-database-maintenance">Cellular
+                                                    Database
+                                                    Maintenance</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-network-consulting">Cellular Network
+                                                    Consulting</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/support"> Support </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/company-profile"> About Us <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li><a href="/company-profile">Company Profile</a></li>
+                                            <li><a href="/company-philosophy">Company Philosophy</a>
+                                            </li>
+                                            <li><a href="/company-history">Company History</a></li>
+                                            <li><a href="/media-files">Media</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+            <section class="bannersec p-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-md-8">
+                    <div class="bannrimg">
+                        <img src="/public/images/banner3.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="VideoRight">
+                        <div class="SearchBox">
+                            <!-- resources/views/common/search_box.blade.php -->
+
+                        </div>
+                         
+                         <div class="ShadowBoxDark">
+                            <!-- <div class="ShadowBoxDark"> -->
+    <h2>
+        <a href="/contact-us" target="_self">Request a free demonstration</a>
+    </h2>
+    <div class="linkks">
+        <a href="/contact-us" target="_self">Sign up for a live Web demonstration of
+            3D
+            Cellular's
+            Wireless Automation Tools, tailored to your needs and availability.</a>
+    </div>
+<!-- </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contentBox">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="contentLeft">
+                        <h2 class="mb-0">Enhanced LTE Tool </h2>
+                        <p>
+                            <em>Reduce Time-to-Market for LTE</em>
+                        </p>
+                        <p>Enhanced LTE Tool (ELTE) for Ericsson ERBS provides operators with an overview of ERBS data from
+                            your entire network. View, audit, compare and make massive ERBS updates easier than ever before.
+                            Bring your LTE network to the market faster, keep it optimized and efficient.</p>
+                        <p>This simple to use, user-friendly and highly flexible tool can make any engineer as good as your
+                            best performance and network engineers. The Data Collection Wizard configures itself and allows
+                            you to collect data on demand or schedule nightly data collections from multiple OSSs, hundreds
+                            of markets and thousands of ERBSs.</p>
+                        <p>Ericsson ELTE is fully compatible with Ericsson ERBS nodes in any LTE network and supports both
+                            GSM/UMTS and CDMA/CDMA2000 standards.</p>
+                        <p>&nbsp;</p>
+                        <h6>Top ELTE Features:</h6>
+                        <ul></ul>
+                        <p style="padding-left: 30px;">
+                            <strong>Access Every ERBS:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">View ERBS data from every OSS and Market in one location for a large
+                            scale overview of your network data. Perform bulk comparisons to ensure data consistency
+                            throughout the entire network.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Automatic Data Collections:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">Scheduled or on-demand data collections can be performed for any
+                            number of Ericsson ERBS network elements.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Single and Multi-Market Table Views:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">ELTE offers specialized spreadsheet-style windows for all available
+                            ERBS classes, with options for sorting, analyzing and editing configuration data from one or
+                            more nodes.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Data Comparison:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">User-defined comparisons can be made between classes from any number
+                            of ERBS nodes, or even against historical data, and can be displayed within a single
+                            spreadsheet-style window.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Bulk Comparison:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">Bulk comparison allows you to compare selected attributes from any or
+                            all required classes against accurate reference data, ensuring that every ERBS follows the
+                            recommended configuration.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Query Tables:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">Powerful and intuitive query functions allow you to pinpoint and
+                            isolate the data you need in record time. Wizard assisted queries can be saved and used again
+                            for any ERBS, at any time.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Auto-Configure ERBS Connections:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">ELTE automatically discovers and configures connection details for
+                            every ERBS configured in any OSS, saving valuable engineering time.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Edit/Update Data:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">Configuration data editing functionality with automatic script
+                            generation capabilities are available for configuring and applying ERBS updates.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Historical Data:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">Database backups are made available for comparison, analysis and
+                            roll-back of configuration data.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>User Authorization:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">All 3D Cellular tools have built-in safeguards and protocols to
+                            prevent unauthorized access to network elements.</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Customize Table View:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">Move, Show/Hide and Pin Columns, ELTE allows you customize the table
+                            views</p>
+                        <p style="padding-left: 30px;">
+                            <strong>Automatic ERBS Class Configuration:</strong>
+                        </p>
+                        <p style="padding-left: 30px;">ELTE automatically configures ERBS class definitions by importing the
+                            ERBS Node Model. This makes it easy to adapt to new ERBS software releases in no time.</p>
+                        <p>&nbsp;</p>
+                        <ul></ul>
+                        <h6>Easy Viewing of Managed Objects</h6>
+                        <p>ERBS data from multiple OSSs is automatically collected when the network is quietest and
+                            displayed in a spreadsheet style window for maximum clarity. Powerful sorting and querying
+                            functions allow you to view the data any way you want. You can hide, reorder or pin columns to
+                            the sides to create custom views. Easily modify attribute values using familiar commands—Find,
+                            Replace, Delete, Cut, Copy and Paste.</p>
+                        <p>&nbsp;</p>
+                        <h6>Making Large Scale Changes</h6>
+                        <p>ELTE’s most useful and timesaving feature is its ability to make large-scale changes. Simply edit
+                            your data and the tool will automatically generate the relevant AMOS commands. ELTE will connect
+                            to the OSS, where the commands can be automatically executed to make changes to any connected
+                            ERBS, maximizing your efficiency. The generated commands can be used for any and all other ERBS
+                            nodes that require the update. Changes that previously took hours now only take minutes!
+                            Accuracy is also improved, as these changes do not have to be input by hand. Best of all, ELTE
+                            covers every step of the process so you no longer have to work with multiple programs to get the
+                            job done.</p>
+                        <p>&nbsp;</p>
+                        <h6>Enhanced LTE at a Glance</h6>
+                        <ul>
+                            <li>Offers a time-saving, global view of ERBS data, from a single class to an entire network
+                                (multiple markets and OSSs).</li>
+                        </ul>
+                        <ul>
+                            <li>No need to convert XML files to Excel and back again. Data collection, views, queries,
+                                audits, edits and updates, together in a common interface.</li>
+                        </ul>
+                        <ul>
+                            <li>Massive updates made easy. Any changes made to one ERBS can easily be made across an entire
+                                market.</li>
+                        </ul>
+                        <ul>
+                            <li>Any engineer can be as good as your best network engineers. The 3D Graphical User Interface
+                                is intuitive and easy to learn, eliminating the need to learn complex commands for different
+                                network elements and tools.</li>
+                        </ul>
+                        <ul>
+                            <li>Simple to produce sophisticated reports. Easily customizable views as well as powerful,
+                                user-friendly queries let you create reports almost effortlessly.</li>
+                        </ul>
+                        <ul>
+                            <li> Less configuration, more productivity. Automatic configuration means never having to spend
+                                time manually entering IP addresses.</li>
+                        </ul>
+                        <p>&nbsp;</p>
+                        <ul></ul>
+                        <p style="text-align: left; padding-left: 30px;">
+                            <strong>
+                                <em>ELTE is the most powerful way to work with multiple ERBS Managed Objects in multiple
+                                    markets</em>
+                            </strong>
+                        </p>
+                        <p style="text-align: left;">
+                            <strong>
+                                <em>
+                                    <br>
+                                </em>
+                            </strong>
+                        </p>
+                        <h6>Find Out More</h6>
+                        <ul>
+                            <li>Screenshots (coming soon): View select images from the Enhanced LTE Tool's intuitive and
+                                user-friendly GUI interface. </li>
+                        </ul>
+                        <p>&nbsp;</p>
+                        <h5>Recommended 3D Cellular Server available</h5>
+                        <ul></ul>
+                        <ul>
+                            <li>2.80Ghz Intel Xeon Processor or similar</li>
+                            <li>250 GB hard drive</li>
+                            <li>6 GB RAM</li>
+                            <li>Microsoft Windows Server Standard Edition 2008 R2 or higher</li>
+                            <li>Microsoft SQL Server Standard Edition 2008 or higher</li>
+                        </ul>
+                        <ul></ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contentRight">
+                        <div class="contentRightBoxx">
+                             <h2>Wireless Automation Tools</h2>
+<ul class="linklistt">
+    <li>
+        <a href="/advance-oss-ribbon">Advance OSS for Ribbon Virtual SR &amp; SBC</a>
+    </li>
+    <li>
+        <a href="/advance-oss">Advance OSS for Oracle SR &amp; SBC</a>
+    </li>
+    
+    <li>
+        <a href="/atas">Advance TAS Audit System</a>
+    </li>
+    
+    
+    <li>
+        <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+    </li>
+    <li>
+        <a href="/lerg-view-tool">LERG View Tool</a>
+    </li>
+    <li>
+        <a href="/digit-translation-tool">Digit Translation Tool</a>
+    </li>
+    <li>
+        <a href="/roam-translation-tool">Roam Translation Tool</a>
+    </li> 
+    <li>
+        <a href="/media-gateway-tool">Media Gateway Tool</a>
+    </li>
+    <li>
+        <a href="/mass-update-tool">Mass Update Tool</a>
+    </li>
+</ul>
+                        </div>
+                        <div class="contentRightBoxx">
+                            <h2>Our Services</h2>
+<ul class="linklistt">
+    <!-- <li>
+        <a href="/audit-services">Audit Services</a>
+    </li> -->
+    <li>
+        <a href="/custom-application-services">Custom Application Services</a>
+    </li>
+    <li>
+        <a href="/cellular-database-maintenance">Cellular Database Maintenance</a>
+    </li>
+    <li>
+        <a href="/cellular-network-consulting">Cellular Network Consulting</a>
+    </li>
+</ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="CopyMsg">© 3D Cellular. All rights reserved.</div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="navvfot">
+                        <ul>
+                            <li>
+                                <a href="/home">Home</a>
+                            </li>
+                            <li>
+                                <a href="/product-overview">Products</a>
+                            </li>
+                            <li>
+                                <a href="/services">Services</a>
+                            </li>
+                            <li>
+                                <a href="/support">Support</a>
+                            </li>
+                            <li>
+                                <a href="/company-profile">About Us</a>
+                            </li>
+                            <li>
+                                <a href="/careers">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+     <script src="/public/js/bootstrap.bundle.min.js"></script>
+    <script src="/public/js/script.js"></script>
+        <script>
+  function changeLanguage(select) {
+        var selectedOption = select.value;
+
+        // Add your logic based on the selected option value
+        switch (selectedOption) {
+            case 'french_site':
+                // Your logic for the French option
+                window.location.href="/accueil";
+                break;
+            // Add more cases as needed
+
+            default:
+                // Default case, maybe for the English option
+                console.log('Default option selected');
+                 window.location.href="/home";
+                break;
+        }
+    }
+</script>
+ </body>
+
+</html>

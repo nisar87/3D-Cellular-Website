@@ -1,0 +1,379 @@
+<!-- resources/views/welcome.blade.php -->
+
+
+
+
+
+<!-- resources/views/layouts/app.blade.php -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="robots" content="index, follow">
+    <meta name="csrf-token" content="rWu5HpFrCJuI6BX3WKdxEvPxajbvvMBKhptfscHH">
+    <meta name="keywords" content="cellular, wireless, network, switch, routing, database">
+    <meta name="title" content="Welcome to 3D Cellular - 3d-cellular.com">
+    <meta name="description"
+        content="3D Cellular is committed to developing the best and most current automation software for today's evolving mobile telecommunications networks.">
+    <meta name="generator" content="Joomla! 1.5 - Open Source Content Management">
+    <!-- <title>Welcome to 3D Cellular - 3d-cellular.com</title> -->
+   <title>Create new query - 3d-cellular.com</title>
+
+    <link href="/public/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/public/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/css/fonts.css">
+    <link rel="stylesheet" href="/public/css/style.css">
+     <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+     
+ 
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-5">
+                    <div class="logo">
+                        <a href="/home">
+                            <img src="/public/images/logo.png" class="img-fluid" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-8 col-7">
+                    <div class="QuickLink">
+                         <ul id="mainlevel1">
+                            <li>
+                                <select id="sellang" name="sellang" class="sel" onchange="changeLanguage(this)">
+                                   <option value="english_site">English</option>
+                                     <option value="french_site" >French</option>
+                                    
+                                </select>
+                            </li>
+                        </ul> 
+                        <ul id="mainlevel">
+                            <li>
+                                <a href="/careers" class="mainlevel">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us" class="mainlevel">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mainNavv">
+                        <nav class="navbar navbar-expand-lg navbar-light">
+                            <a class="navbar-brand" href="#">Navbar</a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <button class="close-toggler" type="button" data-toggle="offcanvas">
+                                    <span>
+                                        <i class="far fa-times" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                                <ul class="navbar-nav mr-auto">
+                                    <li class="nav-item active">
+                                        <a class="nav-link" href="/home"> Home </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/product-overview"> Products <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                             <li>
+                                                <a href="/advance-oss-ribbon">Advance OSS for Ribbon
+                                                    Virtual SR &amp; SBC</a>
+                                            </li>
+                                           
+                                            <li>
+                                                <a href="/advance-oss">Advance OSS for Oracle SR &amp;
+                                                    SBC</a>
+                                            </li>
+                                            
+                                            <li>
+                                                <a href="/atas">Advance TAS Audit System</a>
+                                            </li>
+                                            <li>
+                                                <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/lerg-view-tool">LERG View Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/digit-translation-tool">Digit Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/roam-translation-tool">Roam Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/media-gateway-tool">Media Gateway Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/mass-update-tool">Mass Update Tool</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/services"> Services <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li>
+                                                <a href="/audit-services">Audit Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/custom-application-services">Custom Application
+                                                    Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-database-maintenance">Cellular
+                                                    Database
+                                                    Maintenance</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-network-consulting">Cellular Network
+                                                    Consulting</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/support"> Support </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/company-profile"> About Us <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li><a href="/company-profile">Company Profile</a></li>
+                                            <li><a href="/company-philosophy">Company Philosophy</a>
+                                            </li>
+                                            <li><a href="/company-history">Company History</a></li>
+                                            <li><a href="/media-files">Media</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+            <section class="bannersec p-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-md-8">
+                    <div class="bannrimg">
+                        <img src="/public/images/banner3.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="VideoRight">
+                        <div class="SearchBox">
+                            <!-- resources/views/common/search_box.blade.php -->
+
+                        </div>
+                      
+                        <div class="ShadowBoxDark">
+                            <!-- <div class="ShadowBoxDark"> -->
+    <h2>
+        <a href="/contact-us" target="_self">Request a free demonstration</a>
+    </h2>
+    <div class="linkks">
+        <a href="/contact-us" target="_self">Sign up for a live Web demonstration of
+            3D
+            Cellular's
+            Wireless Automation Tools, tailored to your needs and availability.</a>
+    </div>
+<!-- </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contentBox">
+        <div class="container">
+            <div class="row">
+                 <div class="col-lg-8">
+              <div class="contentLeft">
+                <h2 class="mb-0">Create new query</h2>
+                <p><em>In this task, we'll illustrate how to create a new query to get all ddtsu and ddtvr information from ceqcom2.</em></p>
+                <p>Follow these steps:</p>
+                <ol>
+                    <li>Start MUT and select an ECP in the <em>ECP List Box.</em> </li>
+                    <li>Open the <strong>Mass Update Wizard </strong>, using one of these 3 methods: (1) click <strong><em>New Query </em></strong>on the vertical toolbar, (2) select <strong><em>File </em></strong>&gt; <strong><em>New Query </em></strong>, or (3) type <strong><em>Ctrl + N</em></strong>. </li>
+                    <li>In <em>Query Name </em>, type <em>ceqcom2_ddtsu_ddtvr</em>. </li>
+                    <li>Click <strong><em>Next&gt;</em></strong>. </li>
+                    <li>From the <em>Table Name </em>list, select <em>ceqcom2, Rel. 20 </em>-the <em>ECP Release </em>box auto fills to <em>20</em>. </li>
+                    <li>Click <strong><em>Next&gt;.</em></strong> </li>
+                    <li>First, select <em>ddtsu </em>from <em>Field Name </em>, then select <em>NE </em>(not equal) as <em>Condition</em>, and finally, type <em>0 </em>(zero) as <em>Value</em>. ( <em>Condition </em>not equal&nbsp; 0). </li>
+                    <li>Click <strong><em>Next&gt;.</em></strong> </li>
+                    <li>Accept the default selection <em>No, last criterion.</em> </li>
+                    <li>Click <strong><em>Next&gt;</em></strong>. </li>
+                    <p><strong>Note: </strong>MUT has moved <em>*csno </em>(Cell Site) key field to <em>Dump Fields.</em> All key fields (marked with *) should be left in <em>Dump Fields </em>as they serve to identify the record.</p>
+                    <li>Scroll down <em>Available Fields </em>, hold down the <strong><em>Ctrl </em></strong>key, select <em>ddtsu </em>and <em>ddtvr </em>, and then click <strong><em>Add Fields&gt;&gt; </em></strong>-they are added to <em>Dump Fields.</em> </li>
+                    <li>Hold down the <strong><em>Shift </em></strong>key and select the first 3 <em>Available Fields </em>and click <strong><em>Add Fields&gt;&gt; </em></strong>-they are added to <em>Dump Fields.</em> </li>
+                    <li>Click <strong><em>Next&gt; </em></strong>for the 6 th <strong>Mass Update Wizard </strong>screen. </li>
+                    <li>The query generated should be: DB: ceqcom2 MATCH: ddtsu NE 0 OUTPUT: csno ddtsu ddtvr (+ your 3 choices) ENDDB </li>
+                    <p>If the DBsurvey query does not match the query above, use the <strong><em>&lt;Back </em></strong>button to make changes.</p>
+                    <li>When the query matches, click <strong><em>Next&gt;.</em></strong> </li>
+                    <li>Open a Telnet (OMP) session ( <strong>Virtual Terminal </strong>window) for the selected ECP, using one of these 3 methods: (1) press <strong><em>OMP </em></strong>on the horizontal toolbar, (2) select <strong><em>OMP </em></strong>&gt; <strong><em>Connect to OMP </em></strong>, or (3) type <strong><em>Ctrl + P </em></strong></li>
+                    <li>Enter your login and password. You should be at the OMP shell prompt <strong><em>$ -</em></strong>if the OMP prompts you with a menu, select <em>Miscellaneous... </em>and at the sub-menu select <em>OMP Shell.</em> </li>
+                    <li>Click anywhere on <strong>Mass Update Wizard </strong>to bring it to the front. </li>
+                    <li>Click <strong><em>Next&gt; </em></strong>-MUT executes the DBsurvey and displays the result in the box. </li>
+                    <p>The following steps are the result of executing DBsurvey on the next <strong>Mass Update Wizard </strong>screen.</p>
+                    <li>Verify results of the query. If the query is successful click <strong><em>Transfer Dump </em></strong>(if not, make corrections using the <strong><em>&lt;Back </em></strong>button). </li>
+                    <li>MUT automatically brings up the <strong>Edit Query Output </strong>window, including the query name- <em>ceqcom2_ddtsu_ddtvr </em>-in the header of the window, and displays the dumped fields in it. </li>
+                    <li>Click <strong><em>Finish </em></strong>on the final wizard screen to close it. </li>
+                    <li>Click <strong><em>Done </em></strong>on the <strong>Virtual Terminal </strong>window to close it. </li>
+                    <li>On the <strong>Edit Query Output </strong>window, use the <strong><em>Menu </em></strong>button to sort, edit and print the output. Then (if needed), use the <strong><em>Script </em></strong>button to create and execute an apxrcv script to update the switch with your modifications. </li>
+                    <li>Click <strong><em>Done </em></strong>on the <strong>Edit Query Output </strong>window to close it. </li>
+                    </ol>
+
+                    
+              </div>
+            </div>
+                <div class="col-lg-4">
+                    <div class="contentRight">
+                        <div class="contentRightBoxx">
+                            <h2>Wireless Automation Tools</h2>
+<ul class="linklistt">
+    <li>
+        <a href="/advance-oss-ribbon">Advance OSS for Ribbon Virtual SR &amp; SBC</a>
+    </li>
+    <li>
+        <a href="/advance-oss">Advance OSS for Oracle SR &amp; SBC</a>
+    </li>
+    
+    <li>
+        <a href="/atas">Advance TAS Audit System</a>
+    </li>
+    
+    
+    <li>
+        <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+    </li>
+    <li>
+        <a href="/lerg-view-tool">LERG View Tool</a>
+    </li>
+    <li>
+        <a href="/digit-translation-tool">Digit Translation Tool</a>
+    </li>
+    <li>
+        <a href="/roam-translation-tool">Roam Translation Tool</a>
+    </li> 
+    <li>
+        <a href="/media-gateway-tool">Media Gateway Tool</a>
+    </li>
+    <li>
+        <a href="/mass-update-tool">Mass Update Tool</a>
+    </li>
+</ul>
+                        </div>
+                        <div class="contentRightBoxx">
+                            <h2>Our Services</h2>
+<ul class="linklistt">
+    <!-- <li>
+        <a href="/audit-services">Audit Services</a>
+    </li> -->
+    <li>
+        <a href="/custom-application-services">Custom Application Services</a>
+    </li>
+    <li>
+        <a href="/cellular-database-maintenance">Cellular Database Maintenance</a>
+    </li>
+    <li>
+        <a href="/cellular-network-consulting">Cellular Network Consulting</a>
+    </li>
+</ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="CopyMsg">© 3D Cellular. All rights reserved.</div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="navvfot">
+                        <ul>
+                            <li>
+                                <a href="/home">Home</a>
+                            </li>
+                            <li>
+                                <a href="/product-overview">Products</a>
+                            </li>
+                            <li>
+                                <a href="/services">Services</a>
+                            </li>
+                            <li>
+                                <a href="/support">Support</a>
+                            </li>
+                            <li>
+                                <a href="/company-profile">About Us</a>
+                            </li>
+                            <li>
+                                <a href="/careers">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+     <script src="/public/js/bootstrap.bundle.min.js"></script>
+    <script src="/public/js/script.js"></script>
+        <script>
+  function changeLanguage(select) {
+        var selectedOption = select.value;
+
+        // Add your logic based on the selected option value
+        switch (selectedOption) {
+            case 'french_site':
+                // Your logic for the French option
+                window.location.href="/accueil";
+                break;
+            // Add more cases as needed
+
+            default:
+                // Default case, maybe for the English option
+                console.log('Default option selected');
+                 window.location.href="/home";
+                break;
+        }
+    }
+</script>
+ </body>
+
+</html>

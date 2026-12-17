@@ -1,0 +1,502 @@
+<!-- resources/views/welcome.blade.php -->
+
+
+
+
+
+<!-- resources/views/layouts/app.blade.php -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="robots" content="index, follow">
+    <meta name="csrf-token" content="9qXPJrfGH2dOk6fAqQDQ2YCQ7MWUNr5IqTnNQNMh">
+    <meta name="keywords" content="cellular, wireless, network, switch, routing, database">
+    <meta name="title" content="Welcome to 3D Cellular - 3d-cellular.com">
+    <meta name="description"
+        content="3D Cellular is committed to developing the best and most current automation software for today's evolving mobile telecommunications networks.">
+    <meta name="generator" content="Joomla! 1.5 - Open Source Content Management">
+    <!-- <title>Welcome to 3D Cellular - 3d-cellular.com</title> -->
+   <title>Advance TAS Audit System - 3d-cellular.com</title>
+
+    <link href="/public/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/public/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/css/fonts.css">
+    <link rel="stylesheet" href="/public/css/style.css">
+     <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+     
+ 
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-5">
+                    <div class="logo">
+                        <a href="/home">
+                            <img src="/public/images/logo.png" class="img-fluid" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-8 col-7">
+                    <div class="QuickLink">
+                         <ul id="mainlevel1">
+                            <li>
+                                <select id="sellang" name="sellang" class="sel" onchange="changeLanguage(this)">
+                                   <option value="english_site">English</option>
+                                     <option value="french_site" >French</option>
+                                    
+                                </select>
+                            </li>
+                        </ul> 
+                        <ul id="mainlevel">
+                            <li>
+                                <a href="/careers" class="mainlevel">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us" class="mainlevel">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mainNavv">
+                        <nav class="navbar navbar-expand-lg navbar-light">
+                            <a class="navbar-brand" href="#">Navbar</a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <button class="close-toggler" type="button" data-toggle="offcanvas">
+                                    <span>
+                                        <i class="far fa-times" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                                <ul class="navbar-nav mr-auto">
+                                    <li class="nav-item active">
+                                        <a class="nav-link" href="/home"> Home </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/product-overview"> Products <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                             <li>
+                                                <a href="/advance-oss-ribbon">Advance OSS for Ribbon
+                                                    Virtual SR &amp; SBC</a>
+                                            </li>
+                                           
+                                            <li>
+                                                <a href="/advance-oss">Advance OSS for Oracle SR &amp;
+                                                    SBC</a>
+                                            </li>
+                                            
+                                            <li>
+                                                <a href="/atas">Advance TAS Audit System</a>
+                                            </li>
+                                            <li>
+                                                <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/lerg-view-tool">LERG View Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/digit-translation-tool">Digit Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/roam-translation-tool">Roam Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/media-gateway-tool">Media Gateway Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/mass-update-tool">Mass Update Tool</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/services"> Services <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li>
+                                                <a href="/audit-services">Audit Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/custom-application-services">Custom Application
+                                                    Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-database-maintenance">Cellular
+                                                    Database
+                                                    Maintenance</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-network-consulting">Cellular Network
+                                                    Consulting</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/support"> Support </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/company-profile"> About Us <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li><a href="/company-profile">Company Profile</a></li>
+                                            <li><a href="/company-philosophy">Company Philosophy</a>
+                                            </li>
+                                            <li><a href="/company-history">Company History</a></li>
+                                            <li><a href="/media-files">Media</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+            <section class="bannersec p-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-md-8">
+                    <div class="bannrimg">
+                        <img src="/public/images/banner3.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="VideoRight">
+                        <div class="SearchBox">
+                            <!-- resources/views/common/search_box.blade.php -->
+
+                        </div>
+                         
+                          <div class="ShadowBoxDark">
+                            <!-- <div class="ShadowBoxDark"> -->
+    <h2>
+        <a href="/contact-us" target="_self">Request a free demonstration</a>
+    </h2>
+    <div class="linkks">
+        <a href="/contact-us" target="_self">Sign up for a live Web demonstration of
+            3D
+            Cellular's
+            Wireless Automation Tools, tailored to your needs and availability.</a>
+    </div>
+<!-- </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contentBox">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="contentLeft">
+                        <h2 class="mb-0">Advance TAS Audit System</h2>
+                        <p>
+                            <em>Advanced TAS Audit System for Telephony Application Server</em>
+                        </p>
+                        <br>
+                        <p>
+                            <strong> 3D Cellular's Advance TAS Audit System (ATAS) is a complete multi-vendor Configuration
+                                Management Solution for Telecom Application Servers (TAS). It was created for the #1
+                                cellular network provider in the USA. The solution was required to automate the process of
+                                configuring, auditing and maintaining TAS network elements. Our solution provides a fully
+                                automated audit process, automatically generated configuration updates as well as an
+                                advanced user-interface to view TAS data and verify audit results. This solution is
+                                currently saving the customer substantial engineering time while ensuring perfectly accurate
+                                configuration. ATAS is in use with all supported TAS nodes in the customer network.</strong>
+                        </p>
+                        <p>ATAS currently supports TAS network elements from Ericsson, Nokia and BroadSoft. </p>
+                        <br>
+                        <p></p>
+                        <h5>Major Benefits</h5>
+                        <ul>
+                            <li>Reduced churn with accurate routing and configuration&nbsp;</li>
+                            <li>Lowered costs with optimal routing and configuration&nbsp;</li>
+                            <li>Automation of day-to-day tasks boosts productivity&nbsp;</li>
+                            <li>Proactive optimization of network with auditing features</li>
+                            <li>Increased customer satisfaction and reduce churn</li>
+                            <li>Faster roll-out and restore of network elements</li>
+                            <li>Supports centralized management of network elements</li>
+                        </ul>
+                        <br>
+                        <p></p>
+                        <h5>Architecture</h5>
+                        <img src="/public/images/architecture.png" width="325" border="0" alt="Advance OSS Architecture"
+                            style="float:right">
+                        <p>ATAS supports multiple TAS network elements from multiple vendors, including Ericsson, Nokia and
+                            BroadSoft. It scales to work with any number of TASs. The solution consists of two applications
+                            that work together: a fast, feature-rich desktop client and a powerful server-side admin
+                            station.&nbsp; </p>
+                        <p> ATAS is effortless to install and set-up. It automatically configures connection details for
+                            every required Ericsson, Nokia or BroadSoft TAS, saving valuable engineering time.&nbsp; </p>
+                        <p>
+                            <strong>ATAS Server</strong>: The ATAS Server provides indispensable server-side automation. It
+                            collects configuration data from Ericsson, Nokia and BroadSoft TASs as well as perform scheduled
+                            audits and updates. Data is stored in a fast, always accessible database, which helps to reduce
+                            processor loads and network bandwidth for TASs. Data is always instantly available for Clients
+                            which saves valuable engineering time. Many tasks can be scheduled to run repeatedly, at any
+                            time.
+                        </p>
+                        <p>
+                            <strong>ATAS Client</strong>: The client provides a responsive and intuitive interface that
+                            simplifies and accelerates common or complex tasks. In contrast to many other client-side
+                            applications, this solution is optimized to bring you lightning fast access to data. The client
+                            can connect to the ATAS server to query data in real-time or engineers can download data for
+                            their region and work offline. Scripts can be automatically generated to update TAS
+                            configuration.
+                        </p>
+                        <p>
+                            <strong>ATAS Reporting</strong>: The ATAS server automatically audits production TAS data
+                            against a golden configuration. Automatic daily e-mail reports are sent to engineers, detailing
+                            configuration discrepancies found in their region. High-level statistics reports can also be
+                            sent by e-mail. These include information on the number of discrepancies found by location along
+                            with graphs showing improvements or degradations in each region. Separate reports can be sent
+                            for discrepancies that have not been corrected for 30 days and 60 days. No installation is
+                            required to receive ATAS reports.
+                        </p>
+                        <br>
+                        <p></p>
+                        <img src="/public/images/ericsson-view-rotated.png" width="325" border="0"
+                            alt="Ericsson TAS Table View" style="float:left">
+                        <h5>Configure Networks with Maximum Efficiency</h5>
+                        <p> Configuration Management is at the heart of the Advance TAS Audit System. Configuration data is
+                            automatically collected from Ericsson, Nokia and BroadSoft TASs and is always instantly
+                            available to engineers without putting any strain on the network. Data can be viewed, queried,
+                            audited and even edited with intuitive, time-saving point-and-click controls.</p>
+                        <br style="clear:both">
+                        <p></p>
+                        <h5>Maintain Optimal Configuration with Golden Rules</h5>
+                        <p>ATAS includes a number of features designed to ensure accurate routing using Golden Rules. These
+                            features were requested and extensively tested by engineers in the field. The program allows
+                            operators to define Golden Rules, a set of reference parameters that can be used to
+                            automatically validate the configuration of the TAS network elements that they are responsible
+                            for. When the program finds discrepancies between the reference parameters and the actual
+                            configuration, corrective scripts can be automatically generated to update the TAS.</p>
+                        <br style="clear:both">
+                        <p></p>
+                        <img src="/public/images/data-collection-rotated.png" width="325" style="float:right; margin-right:20px"
+                            border="0" alt="Data Collection Wizard">
+                        <h5>Automatically Generate Scripts to Update Configuration </h5>
+                        <p>Configuration data can be easily edited for multiple TASs using a simple spreadsheet style window
+                            which is designed to minimize human error. Scripts are automatically generated which can be
+                            saved and shared with colleagues to be reviewed or modified before being executed.</p>
+                        <br style="clear:both">
+                        <p></p>
+                        <h5>Automatically Backup and Restore Configuration</h5>
+                        <p>The ATAS server automatically creates configuration backups and safely stores them on the
+                            network. If required, engineers can also make backups on demand. When needed, configuration
+                            backups can be automatically or manually restored to roll-back TAS configuration.&nbsp;</p>
+                        <br style="clear:both">
+                        <img src="/public/images/broadsoft-rotated.png" width="325" border="0" alt="table view"
+                            style="float:right">
+                        <p></p>
+                        <h5>Intuitive User-Interface</h5>
+                        <p>Manufacturers may be great at making network elements but their configuration software is often
+                            cumbersome and difficult to use because there is no financial incentive to improve them. All 3D
+                            Cellular solutions share the same easy to learn and user-friendly interface, making it simple to
+                            work with multiple network elements from multiple vendors. Complex tasks are reduced to a few
+                            clicks and wizards help to accelerate learning with on-screen instructions. Massive amounts of
+                            data can be viewed in a clear and customizable spreadsheet-style view. Intuitive point-and-click
+                            query functions allow you to pinpoint and isolate the data you need in record time. Powerful
+                            wizard assisted queries can be saved and used again for any TAS, at any time. With just a few
+                            clicks, sophisticated reports can be created and shared with colleagues.</p>
+                        <br style="clear:both">
+                        <p></p>
+                        <h5>Automated Features</h5>
+                        <p>
+                            <strong>Automated Golden Rule Definition</strong>: Allows creation of a highly flexible
+                            reference configuration with support for wildcards and complex rules. ATAS automatically scans
+                            existing configurations to compile a complete set of Golden Rules for each network element which
+                            are then simple to update as needed. Engineers can automatically compare configuration data
+                            against golden rules for unparalleled configuration accuracy.
+                        </p>
+                        <p>
+                            <strong>Automated Golden Rule Reporting</strong>: Automatically receive detailed daily e-mail
+                            reports on configuration discrepancies with detailed results for TASs in your area.
+                        </p>
+                        <p>
+                            <strong>Golden Rules Dashboard</strong>: Automatic e-mail reports provide high-level statistics
+                            for configuration issues, broken down by date and region. Receive daily notifications for issues
+                            that have gone uncorrected for more than 30 or 60 days.
+                        </p>
+                        <p>
+                            <strong>Automatically Backup and Restore Configuration</strong>: Automatically create
+                            configuration backup files every day for all your TASs. These can be restored automatically or
+                            manually, when needed.
+                        </p>
+                        <p>
+                            <strong>Fully Automatic Data Collection</strong>: ATAS automatically collects Ericsson, Nokia
+                            and BroadSoft TAS data, every day, making it always and instantly accessible to engineers.
+                            Scheduled or on-demand data collection can be performed for any number of TAS network elements.
+                        </p>
+                        <p>
+                            <strong>Automated Data Comparison</strong>: Bulk comparison allows you to automatically compare
+                            selected fields in any number of TASs, or even against historical data.
+                        </p>
+                        <p>
+                            <strong>Automatically Meet Vendor Software Updates</strong>: ATAS automatically detects vendor
+                            software updates and instantly re-configures itself to handle any changes. It supports multiple
+                            software versions simultaneously.
+                        </p>
+                        <br>
+                        <p></p>
+                        <h5>The 3D Cellular Experience</h5>
+                        <p>3D Cellular has more than two decades of experience developing superior software for mobile
+                            networks. Our solutions provide rapid return on investment and we never rest until our customers
+                            are completely satisfied. If you would like to see how Advance OSS can help keep your network up
+                            to speed, contact us for a commitment-free demonstration.</p>
+                        <br>
+                        <img src="/public/images/atas-mdi.png" width="650" border="0" alt="The 3D Cellular Experience">
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contentRight">
+                        <div class="contentRightBoxx">
+                            <h2>Wireless Automation Tools</h2>
+<ul class="linklistt">
+    <li>
+        <a href="/advance-oss-ribbon">Advance OSS for Ribbon Virtual SR &amp; SBC</a>
+    </li>
+    <li>
+        <a href="/advance-oss">Advance OSS for Oracle SR &amp; SBC</a>
+    </li>
+    
+    <li>
+        <a href="/atas">Advance TAS Audit System</a>
+    </li>
+    
+    
+    <li>
+        <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+    </li>
+    <li>
+        <a href="/lerg-view-tool">LERG View Tool</a>
+    </li>
+    <li>
+        <a href="/digit-translation-tool">Digit Translation Tool</a>
+    </li>
+    <li>
+        <a href="/roam-translation-tool">Roam Translation Tool</a>
+    </li> 
+    <li>
+        <a href="/media-gateway-tool">Media Gateway Tool</a>
+    </li>
+    <li>
+        <a href="/mass-update-tool">Mass Update Tool</a>
+    </li>
+</ul>
+                        </div>
+                        <div class="contentRightBoxx">
+                            <h2>Our Services</h2>
+<ul class="linklistt">
+    <!-- <li>
+        <a href="/audit-services">Audit Services</a>
+    </li> -->
+    <li>
+        <a href="/custom-application-services">Custom Application Services</a>
+    </li>
+    <li>
+        <a href="/cellular-database-maintenance">Cellular Database Maintenance</a>
+    </li>
+    <li>
+        <a href="/cellular-network-consulting">Cellular Network Consulting</a>
+    </li>
+</ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="CopyMsg">© 3D Cellular. All rights reserved.</div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="navvfot">
+                        <ul>
+                            <li>
+                                <a href="/home">Home</a>
+                            </li>
+                            <li>
+                                <a href="/product-overview">Products</a>
+                            </li>
+                            <li>
+                                <a href="/services">Services</a>
+                            </li>
+                            <li>
+                                <a href="/support">Support</a>
+                            </li>
+                            <li>
+                                <a href="/company-profile">About Us</a>
+                            </li>
+                            <li>
+                                <a href="/careers">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+     <script src="/public/js/bootstrap.bundle.min.js"></script>
+    <script src="/public/js/script.js"></script>
+        <script>
+  function changeLanguage(select) {
+        var selectedOption = select.value;
+
+        // Add your logic based on the selected option value
+        switch (selectedOption) {
+            case 'french_site':
+                // Your logic for the French option
+                window.location.href="/accueil";
+                break;
+            // Add more cases as needed
+
+            default:
+                // Default case, maybe for the English option
+                console.log('Default option selected');
+                 window.location.href="/home";
+                break;
+        }
+    }
+</script>
+ </body>
+
+</html>

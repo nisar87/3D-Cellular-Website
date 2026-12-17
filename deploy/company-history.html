@@ -1,0 +1,498 @@
+<!-- resources/views/welcome.blade.php -->
+
+
+
+
+
+<!-- resources/views/layouts/app.blade.php -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="robots" content="index, follow">
+    <meta name="csrf-token" content="gyx2kbYqJTcsJrvsahICJSu8RY0zI2JgkDAL4Zq2">
+    <meta name="keywords" content="cellular, wireless, network, switch, routing, database">
+    <meta name="title" content="Welcome to 3D Cellular - 3d-cellular.com">
+    <meta name="description"
+        content="3D Cellular is committed to developing the best and most current automation software for today's evolving mobile telecommunications networks.">
+    <meta name="generator" content="Joomla! 1.5 - Open Source Content Management">
+    <!-- <title>Welcome to 3D Cellular - 3d-cellular.com</title> -->
+   <title>Company History - 3d-cellular.com</title>
+
+    <link href="/public/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/public/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/css/fonts.css">
+    <link rel="stylesheet" href="/public/css/style.css">
+     <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+     
+ 
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-5">
+                    <div class="logo">
+                        <a href="/home">
+                            <img src="/public/images/logo.png" class="img-fluid" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-8 col-7">
+                    <div class="QuickLink">
+                         <ul id="mainlevel1">
+                            <li>
+                                <select id="sellang" name="sellang" class="sel" onchange="changeLanguage(this)">
+                                   <option value="english_site">English</option>
+                                     <option value="french_site" >French</option>
+                                    
+                                </select>
+                            </li>
+                        </ul> 
+                        <ul id="mainlevel">
+                            <li>
+                                <a href="/careers" class="mainlevel">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us" class="mainlevel">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mainNavv">
+                        <nav class="navbar navbar-expand-lg navbar-light">
+                            <a class="navbar-brand" href="#">Navbar</a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <button class="close-toggler" type="button" data-toggle="offcanvas">
+                                    <span>
+                                        <i class="far fa-times" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                                <ul class="navbar-nav mr-auto">
+                                    <li class="nav-item active">
+                                        <a class="nav-link" href="/home"> Home </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/product-overview"> Products <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                             <li>
+                                                <a href="/advance-oss-ribbon">Advance OSS for Ribbon
+                                                    Virtual SR &amp; SBC</a>
+                                            </li>
+                                           
+                                            <li>
+                                                <a href="/advance-oss">Advance OSS for Oracle SR &amp;
+                                                    SBC</a>
+                                            </li>
+                                            
+                                            <li>
+                                                <a href="/atas">Advance TAS Audit System</a>
+                                            </li>
+                                            <li>
+                                                <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/lerg-view-tool">LERG View Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/digit-translation-tool">Digit Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/roam-translation-tool">Roam Translation
+                                                    Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/media-gateway-tool">Media Gateway Tool</a>
+                                            </li>
+                                            <li>
+                                                <a href="/mass-update-tool">Mass Update Tool</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/services"> Services <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li>
+                                                <a href="/audit-services">Audit Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/custom-application-services">Custom Application
+                                                    Services</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-database-maintenance">Cellular
+                                                    Database
+                                                    Maintenance</a>
+                                            </li>
+                                            <li>
+                                                <a href="/cellular-network-consulting">Cellular Network
+                                                    Consulting</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/support"> Support </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/company-profile"> About Us <span
+                                                class="caret">
+                                                <i class="fas fa-caret-down"></i>
+                                            </span>
+                                        </a>
+                                        <i class="fas fa-caret-down"></i>
+                                        <ul class="submenu">
+                                            <li><a href="/company-profile">Company Profile</a></li>
+                                            <li><a href="/company-philosophy">Company Philosophy</a>
+                                            </li>
+                                            <li><a href="/company-history">Company History</a></li>
+                                            <li><a href="/media-files">Media</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+            <section class="bannersec p-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-md-8">
+                    <div class="bannrimg">
+                        <img src="/public/images/banner1.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="VideoRight">
+                        <div class="SearchBox">
+                            <!-- resources/views/common/search_box.blade.php -->
+
+                        </div>
+                         
+                         <div class="ShadowBoxDark">
+                            <!-- <div class="ShadowBoxDark"> -->
+    <h2>
+        <a href="/contact-us" target="_self">Request a free demonstration</a>
+    </h2>
+    <div class="linkks">
+        <a href="/contact-us" target="_self">Sign up for a live Web demonstration of
+            3D
+            Cellular's
+            Wireless Automation Tools, tailored to your needs and availability.</a>
+    </div>
+<!-- </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contentBox">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="contentLeft">
+                        <h2>Company History</h2>
+                        <h5>2023</h5>
+                        <p>Significant new functionality was added to Advance OSS for Ribbon Virtual SR-SBCs for both Session Routers and Session Border Controllers. The new functionality includes several advanced audit capabilities.</p>
+                        <p>&nbsp;</p>
+                        <h5>2021</h5>
+                        <p>Development was completed on the Advance TAS Audit System, for Ericsson, Broadsoft and Nokia TAS.</p>
+                        <p>&nbsp;</p>
+                        <h5>2020</h5>
+                        <p>Development was completed on Advance OSS for Ribbon Virtual Session Border Controller and Session Router.</p>
+                        <p>&nbsp;</p>
+                        <h5>2016</h5>
+                        <p>Development was completed on Advance OSS for Oracle Session Border Controller and Session Router.</p>
+                        <p>&nbsp;</p>
+                        <h5>September 2012</h5>
+                        <p>Development was completed on the Enhanced LTE Solution for Ericsson LTE ERBS nodes, consisting of two separate tools:
+                            <ul><li>Ericsson Mass Update Tool (EMUT) provides RF engineers with fine-tuned control over data collection and large scale updates.
+                                </li>
+                                <li>Ericsson LTE Tool (ELTE) provides operators with a "big picture" of the ERBS nodes in their network in addition to automated auditing and update capabilities.</li></ul></p>
+                        <p>&nbsp;</p>
+                        <h5>December 2011</h5>
+                        <p>Development was completed on the "new generation" Huawei Digit Translation Tool.</p>
+                        <p>&nbsp;</p>
+                        <h5>October 2011</h5>
+                        <p>Development was completed on the "new generation" Ericsson Radio Network Controller Tool. </p>
+                        <p>&nbsp;</p>
+                        <h5>August 2011</h5>
+                        <p>Development was completed on the "new generation" Ericsson Media Gateway Tool.</p>
+                         
+                         
+                        <p>&nbsp;</p>
+                        <h5>June 2011</h5>
+                        <p>Development was completed on the "new generation" Nokia Digit Translation Tool.</p>
+                        <p>&nbsp;</p>
+                        <h5>April 2011</h5>
+                        <p>The Ericsson Digit Translation Tool was rewritten from the ground up to take advantage of newer technologies, extending the lifespan of the product for future operating systems and beginning a "new generation" of 3D tools.</p>
+                        <p>&nbsp;</p>
+                        <h5>December 2010</h5>
+                        <p>3D Cellular completed development of a new product for configuration of Ericsson Radio Network Controllers: the Ericsson RNC Tool (ERNCT).</p>
+                        <p>&nbsp;</p>
+                        <h5>August 2010</h5>
+                        <p>3G support was added to the Nokia Digit Translation Tool.</p>
+                        <p>&nbsp;</p>
+                        <h5>June 2010</h5>
+                        <p>A leading network operator in Italy purchased 3D Cellular Ericsson solutions to manage their core configuration.</p>
+                        <p>&nbsp;</p>
+                        <h5>February 2010</h5>
+                        <p>A major update to the Ericsson Digit Translation Tool provided support for 3G networks.</p>
+                        <p>&nbsp;</p>
+                        <h5>August 2009</h5>
+                        <p>3D Cellular completed development of the Ericsson Media Gateway Tool (EMGWT), a brand new product for the configuration of Ericsson Media Gateways and network performance monitoring.</p>
+                        <p>&nbsp;</p>
+                        <h5>April 2009</h5>
+                        <p>3D Cellular completed development of Digit Translation Tool for Huawei systems.</p>
+                        <p>&nbsp;</p>
+                        <h5>December 2008</h5>
+                        <p>At the request of customers, 3D Cellular deployed the new Digit Translation Tool for Samsung Wireless Soft-switches.</p>
+                        <p>&nbsp;</p>
+                        <h5>June 2008</h5>
+                        <p>3D Cellular developed a new administration server and Digit Translation Tool client applications for the leading US wireless carrier.</p>
+                        <p>&nbsp;</p>
+                        <h5>March 2008</h5>
+                        <p>3D Cellular developed HQ in the Mass Update Tool for Alcatel-Lucent data collection.</p>
+                        <p>&nbsp;</p>
+                        <h5>January 2008</h5>
+                        <p>3D Cellular began development of the Digit Translation Tool for European wireless carriers. The software was developed for use with Nokia and Ericsson 2G switches.</p>
+                        <p>&nbsp;</p>
+                        <h5>October 2007</h5>
+                        <p>3D Cellular achieved a major milestone with over 250 users of the Mass Update Tool, including Translation and Operations engineers.</p>
+                        <p>&nbsp;</p>
+                        <h5>July 2007</h5>
+                        <p>3D Cellular deployed the Mass Update Tool in two major regions for the leading American wireless carrier's RF system performance engineers.</p>
+                        <p>&nbsp;</p>
+                        <h5>May 2007</h5>
+                        <p>3D Cellular deployed customized servers in two major regions for the leading US wireless carrier for the Digit Translation Tool and the Roam Translation Tool.</p>
+                        <p>&nbsp;</p>
+                        <h5>March 2007</h5>
+                        <p>3D Cellular released the commercial version of the Roam Translation Tool - Administrator 2.0 to a major American wireless carrier.</p>
+                        <p>&nbsp;</p>
+                        <h5>January 2007</h5>
+                        <p>3D Cellular released a new commercial version of the Administrator version of the Roam Translation Tool for Nortel and Alcatel-Lucent switches.</p>
+                        <p>&nbsp;</p>
+                        <h5>Fall 2006</h5>
+                        <p>3D Cellular released a new version of the Mass Update Tool including EVDO capabilities. Further feature development in the Mass Update Tool included Cell Inventory.</p>
+                        <p>&nbsp;</p>
+                        <h5>July 2006</h5>
+                        <p>The leading US wireless carrier requested the EVDO Tool to query, display and change EVDO containers.
+                        </p>
+                        <h5>April 2006</h5>
+                        <p>3D Cellular released a software update for the Digit Translation Tool for Nortel and Alcatel-Lucent switches, including greatly improved Local Exchange Routing Guide (LERG) and Least Cost Routing (LCR) features.
+
+                        </p>
+                        <h5>February 2006</h5>
+                        <p>3D Cellular further developed the Local Exchange Routing Guide (LERG) update/audit features in the Digit Translation Tool using the LERG 7 Sha database.
+
+                        </p>
+                        <h5>October 2005</h5>
+                        <p>3D Cellular released the Administrator version of the Roam Translation Tool, replacing the existing CARMS.
+                        </p>
+                        <h5>July 2005</h5>
+                        <p>3D Cellular released software upgrades for Lucent and Nortel switches in the Digit Translation Tool, including the new Compare and Query features.
+
+                        </p>
+                        <h5>April 2005</h5>
+                        <p>3D Cellular began development of the Administrator version of the Roam Translation Tool.
+
+                        </p>
+                        <h5>February 2005</h5>
+                        <p>Another major American wireless carrier commissioned the Administrator version of 3D Cellular's Roam Translation Tool for their Lucent and Nortel switches.
+
+                        </p>
+                        <h5>Fall 2004</h5>
+                        <p>A major regional division of the leading US wireless carrier requested that 3D Cellular develop Least Cost Routing features (LCR) in its Digit Translation Tool.
+
+                        </p>
+                        <p>The same wireless carrier requested 3D Cellular to carry out development for the SANE project requirement concerning SSH secure switch access in the Mass Update Tool.
+                        </p>
+                        <p>
+                            Upon request from the wireless carrier, 3D Cellular upgraded development of the Mass Update Tool SANE access security (SSh5). 3D Cellular continued development of the Mass Update Tool for RF system performance engineers.
+
+                        </p>
+                        <h5>August 2011</h5>
+                        <p>Development was completed on the "new generation" Ericsson Media Gateway Tool. <br>
+                            <br>
+                        </p>
+                        <h5>Summer 2004</h5>
+                        <p>The second tool for the Nortel environment — the Nortel Roam Translation Tool — was released. At the same time, major additions and features were made to the 3D Cellular Mass Update Tool for Lucent Wireless Systems. The Mass Update Tool was re-deployed at the request of the leading US cellular service provider in order to optimize their systems and handle major projects requiring mass changes to translation databases. </p>
+                        <p>
+                            The leading US wireless carrier requested 3D Cellular to develop the 'Cell Clone Wizard' feature. </p>
+                        <p>3D Cellular deployed the Digit Translation Tool, the Roam Translation Tool and the Mass Update Tool for a major US cellular carrier's Lucent switches. Additionally, they implemented the Digit Translation Tool and the Roam Translation Tool for their Nortel switches.</p>
+                        <p>Later that summer, 3D Cellular developed new features in the Nortel Digit Translation Tool including audits and Oracle database compatibility.</p>
+ 
+                        <h5>January 2004</h5>
+                        <p>The development of 3D tools for the Nortel DMS-MTX environment resulted in the first 3D Cellular tool — the Nortel Digit Translation Tool — to be brought to market for a major wireless carrier in the USA. The tool was developed in cooperation with the wireless service provider, then later sold to a second US cellular provider, pushing the development of new features even further. 
+                        </p>
+                        <p> 3D Cellular began deployment of the Mass Update Tool for the leading American wireless carrier's RF performance engineers.
+                        </p>
+                        <h5>March 2003</h5>
+                        <p>3D Cellular exhibited at the CTIA Wireless trade show in New Orleans, officially taking the "Satisfying the need for speed" campaign on the road. CTIA WIRELESS 2003 brought together all industries related to wireless communications for three intense days. CTIA WIRELESS 2003 encouraged the exchange of ideas, partnerships and collaboration. For 3D Cellular, this show marked the beginning of discussions with Nortel and prompted an increase in tool development for DMS-MTX systems.
+
+                         <h5>Fall 2002/Winter 2003</h5>
+                        <p>3D Cellular launched a series of advertisements in RCR Wireless Magazine illustrating variations of the new company marketing slogan "Satisfying the need for speed". The ad campaign highlighted the benefits of 3D Cellular's tools for wireless providers and their customers. </p>
+
+                        <h5>Spring 2002</h5>
+                        <p>The LERG View Tool — compatible with all wireless environments — was released to provide all wireless engineers with easy viewing and updating of the LERG databases in order to cope with frequent Telcordia LERG Routing Guide releases. The LERG View was first built into Digit Translation Tool, but requests from customers for a stand-alone version prompted further development and release as a separate tool.
+                         </p>
+
+                        <h5>Winter 2001</h5>
+                        <p>The Mass Update Tool for Lucent Wireless Systems was released to provide wireless engineers with access to the complete set of Lucent databases and gave them the ability to make large scale changes. The tool soon became the "Tool of Choice" for RF performance engineers using 3D Cellular programs.</p>
+                        <h5>1998</h5>
+                        <p>Two years later, 3D Cellular released and sold their first tools, the Digit Translation Tool, the Roam Translation Tool and the Antenna Face Tool for Lucent Wireless Systems.</p>
+
+                        <h5>1996</h5>
+                        <p>In 1996, two engineers pooled their combined telecommunications and programming experience of 30+ years and founded 3D Cellular Inc. — a company dedicated to designing, developing and deploying better wireless automation tools to address and solve the shortcomings found in existing switch software.</p>
+
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contentRight">
+                        <div class="contentRightBoxx">
+                            <h2>Wireless Automation Tools</h2>
+<ul class="linklistt">
+    <li>
+        <a href="/advance-oss-ribbon">Advance OSS for Ribbon Virtual SR &amp; SBC</a>
+    </li>
+    <li>
+        <a href="/advance-oss">Advance OSS for Oracle SR &amp; SBC</a>
+    </li>
+    
+    <li>
+        <a href="/atas">Advance TAS Audit System</a>
+    </li>
+    
+    
+    <li>
+        <a href="/enhanced-lte-tool">Enhanced LTE Tool</a>
+    </li>
+    <li>
+        <a href="/lerg-view-tool">LERG View Tool</a>
+    </li>
+    <li>
+        <a href="/digit-translation-tool">Digit Translation Tool</a>
+    </li>
+    <li>
+        <a href="/roam-translation-tool">Roam Translation Tool</a>
+    </li> 
+    <li>
+        <a href="/media-gateway-tool">Media Gateway Tool</a>
+    </li>
+    <li>
+        <a href="/mass-update-tool">Mass Update Tool</a>
+    </li>
+</ul>
+                        </div>
+                        <div class="contentRightBoxx">
+                            <h2>Our Services</h2>
+<ul class="linklistt">
+    <!-- <li>
+        <a href="/audit-services">Audit Services</a>
+    </li> -->
+    <li>
+        <a href="/custom-application-services">Custom Application Services</a>
+    </li>
+    <li>
+        <a href="/cellular-database-maintenance">Cellular Database Maintenance</a>
+    </li>
+    <li>
+        <a href="/cellular-network-consulting">Cellular Network Consulting</a>
+    </li>
+</ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="CopyMsg">© 3D Cellular. All rights reserved.</div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="navvfot">
+                        <ul>
+                            <li>
+                                <a href="/home">Home</a>
+                            </li>
+                            <li>
+                                <a href="/product-overview">Products</a>
+                            </li>
+                            <li>
+                                <a href="/services">Services</a>
+                            </li>
+                            <li>
+                                <a href="/support">Support</a>
+                            </li>
+                            <li>
+                                <a href="/company-profile">About Us</a>
+                            </li>
+                            <li>
+                                <a href="/careers">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/contact-us">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+     <script src="/public/js/bootstrap.bundle.min.js"></script>
+    <script src="/public/js/script.js"></script>
+        <script>
+  function changeLanguage(select) {
+        var selectedOption = select.value;
+
+        // Add your logic based on the selected option value
+        switch (selectedOption) {
+            case 'french_site':
+                // Your logic for the French option
+                window.location.href="/accueil";
+                break;
+            // Add more cases as needed
+
+            default:
+                // Default case, maybe for the English option
+                console.log('Default option selected');
+                 window.location.href="/home";
+                break;
+        }
+    }
+</script>
+ </body>
+
+</html>
