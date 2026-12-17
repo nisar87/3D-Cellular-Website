@@ -1,2 +1,1 @@
-/* Address of the Google Apps Script web app that receives the contact and careers forms. */
-window.FORM_ENDPOINT = '';
+window.FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwcn1sJ3HDxdbfK9F2Ue9LkS6LBaht5zHpSDDQDvEaux0Ic80ISJuNFrhbOMqKgYbc/exec';
