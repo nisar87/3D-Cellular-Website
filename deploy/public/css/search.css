@@ -1,0 +1,7 @@
+/* Extra styles for the search results page only. */
+.search-results .search-count { margin-bottom: 16px; }
+.search-list { list-style: none; padding: 0; margin: 0; }
+.search-item { margin: 0 0 18px; padding: 0 0 14px; border-bottom: 1px solid #ddd; }
+.search-item a { font-weight: bold; }
+.search-item p { margin: 4px 0 0; }
+.search-item mark { background: #fff3a3; padding: 0 1px; }

@@ -108,8 +108,17 @@
                 <div class="col-lg-4 col-md-4">
                     <div class="VideoRight">
                         <div class="SearchBox">
-                            
-                        </div>
+<div class="SearchBox mt-2">
+    <form action="/recherche" method="get" class="site-search">
+        <div class="search">
+            <input name="q" id="searchInput" maxlength="40" alt="Recherche" class="inputbox InpSearch" type="text"
+                size="40" value="Recherche" onblur="if(this.value=='') this.value='Recherche';"
+                onfocus="if(this.value=='Recherche') this.value='';">
+            <input type="submit" value="" class="button BtnSearch">
+        </div>
+    </form>
+</div>
+</div>
 
                          <div class="ShadowBoxDark">
                             <h2>
@@ -173,7 +182,7 @@
                                 </tr>
                             </tbody>
                         </table>
-                        <form class="contFormm" action="https://3d-cellular.com/contact-us"method="post" id="contFormm">
+                        <form class="contFormm" action="#" method="post" id="contFormm">
                              
                                   <span id="messageSection"></span>
                              
@@ -233,7 +242,7 @@
                             <label for="inputComments" class="col-sm-2 col-form-label"> 
                                 </label>
                                 <div class="col-sm-10 captcha">
-                                    <span><img src="/captcha/default?JOktalhl" ></span>
+                                    <span></span>
                                      <button type="button" class="btn btn-danger" class="reload" id="reload">
                                             &#x21bb;
                                         </button>
@@ -259,8 +268,7 @@
                             </div>  --> 
   
                             <input type="hidden" name="contact" value="">
-                            <input type="hidden" name="language" value="fr">
-                            <input type="hidden" name="_token" value="IbcfrRta1pC3t1U9sRMStBWE3HN1CwWGBmugpbNu" autocomplete="off">                            <button type="submit" class="btn btn-primary">Soumettre</button>
+                            <input type="hidden" name="language" value="fr">                            <button type="submit" class="btn btn-primary">Soumettre</button>
                         </form>
                     </div>
                 </div>
@@ -368,6 +376,8 @@
         </div></footer>
      <script src="/public/js/bootstrap.bundle.min.js"></script>
     <script src="/public/js/script.js"></script>
+    <script src="/public/js/form-config.js"></script>
+    <script src="/public/js/site-forms.js"></script>
     <script>
   function changeLanguage(select) {
         var selectedOption = select.value;
@@ -391,112 +401,9 @@
 
           <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-        <script> 
-            $(document).ready(function(e) {
-                $(document).on('submit', '#contFormm22', function(e) {
-                    e.preventDefault();
-                    $('#validation_error').text(''); 
-                    $('#validation_error').parent().parent().show(); 
-                    // Collect form data
-                    var formData = {
-                        subject: $('[name="subject"]').val(),
-                        name: $('[name="name"]').val(),
-                        email: $('[name="email"]').val(),
-                        phone: $('[name="phone"]').val(),
-                        company: $('[name="company"]').val(),
-                        message: $('[name="message"]').val(),
-                        captcha: $('[name="captcha"]').val(),
-                    };
-                    console.log('formData', formData);
-                    // Check for empty fields
-                    var emptyFields = Object.keys(formData).filter(function(key) {
-                        return formData[key] === '' || formData[key] === undefined;
+        
 
-                    });
-
-                    if (emptyFields.length > 0) {
-                        Swal.fire({
-                            title: 'Error!',
-                            text: 'Please enter all required fields',
-                            icon: 'error',
-                            confirmButtonText: 'Cool'
-                        });
-                    } else {
-                        console.log('validation passed  successfully');
-                        $('#contFormm').submit();
-                        // $('#contFormm').unbind('submit').submit();
-
-                        // Fetch CSRF token from the meta tag in your HTML
-                        var csrfToken = $('meta[name="csrf-token"]').attr('content');
-
-                        // Include CSRF token in your formData
-                        formData._token = csrfToken;
-
-
-                        // Example: You might want to submit the form using AJAX
-                        $.ajax({
-                            url: 'https://3d-cellular.com/contact-us',
-                            method: 'POST',
-                            data: formData,
-                            success: function(response) {
-                                
-                                // Handle success response
-                            },
-                            error: function(error) {
-                                  console.log('error',error.responseText);
-                                 var errorResponse = JSON.parse(error.responseText);
-                                  console.log(errorResponse.errors);
-                                //$('#validation_error').text(errorResponse.message) ;
-                                //$('#validation_error').parent().parent().show();
-
-                                // Clear existing error messages
-                                $('#validation_error').empty();
-
-                                // Display each error in a Bootstrap alert-danger div
-                                $.each(errorResponse.errors, function (key, value) {
-                                    var errorMessage = '<div class="alert alert-danger" role="alert">' + value[0] + '</div>';
-                                    $('#validation_error').append(errorMessage);
-                                });
-                                $('#validation_error').parent().parent().show();
-
-
-                            }
-                        });
-                    }
-                });
-
-
-
-            });
-
-            function validateEmail(emailentered) {
-                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                if (!emailRegex.test(emailentered)) {
-                    Swal.fire({
-                        title: 'Error!',
-                        text: 'Please enter a valid email address',
-                        icon: 'error',
-                        confirmButtonText: 'Cool'
-                    })
-                }
-
-            }
-            $('#inputEmail').on('focusout', function() {
-                validateEmail($(this).val());
-            });
-        </script>
-
-        <script type="text/javascript">
-            $('#reload').click(function () {
-                $.ajax({
-                    method: 'GET',
-                   url: 'http://3d-cellular.com/reload-captcha',
-                    success: function (data) {
-                        $(".captcha span").html(data.captcha);
-                    }
-                });
-            });
-        </script>
+        
  </body>
 
 </html>

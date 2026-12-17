@@ -191,7 +191,16 @@
                 <div class="col-lg-4 col-md-4">
                     <div class="VideoRight">
                         <div class="SearchBox">
-                            <!-- resources/views/common/search_box.blade.php -->
+                            <div class="SearchBox mt-2">
+    <form action="/search" method="get" class="site-search">
+        <div class="search">
+            <input name="q" id="searchInput" maxlength="40" alt="Search" class="inputbox InpSearch" type="text"
+                size="40" value="Search" onblur="if(this.value=='') this.value='Search';"
+                onfocus="if(this.value=='Search') this.value='';">
+            <input type="submit" value="" class="button BtnSearch">
+        </div>
+    </form>
+</div>
 
                         </div>
                          

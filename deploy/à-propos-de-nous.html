@@ -108,8 +108,17 @@
                 <div class="col-lg-4 col-md-4">
                     <div class="VideoRight">
                         <div class="SearchBox">
-                            
-                        </div>
+<div class="SearchBox mt-2">
+    <form action="/recherche" method="get" class="site-search">
+        <div class="search">
+            <input name="q" id="searchInput" maxlength="40" alt="Recherche" class="inputbox InpSearch" type="text"
+                size="40" value="Recherche" onblur="if(this.value=='') this.value='Recherche';"
+                onfocus="if(this.value=='Recherche') this.value='';">
+            <input type="submit" value="" class="button BtnSearch">
+        </div>
+    </form>
+</div>
+</div>
 
                          <div class="ShadowBoxDark">
                             <h2>

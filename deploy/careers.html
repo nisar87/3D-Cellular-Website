@@ -191,7 +191,16 @@
                 <div class="col-lg-4 col-md-4">
                     <div class="VideoRight">
                         <div class="SearchBox">
-                            <!-- resources/views/common/search_box.blade.php -->
+                            <div class="SearchBox mt-2">
+    <form action="/search" method="get" class="site-search">
+        <div class="search">
+            <input name="q" id="searchInput" maxlength="40" alt="Search" class="inputbox InpSearch" type="text"
+                size="40" value="Search" onblur="if(this.value=='') this.value='Search';"
+                onfocus="if(this.value=='Search') this.value='';">
+            <input type="submit" value="" class="button BtnSearch">
+        </div>
+    </form>
+</div>
 
                         </div>
                         
@@ -254,7 +263,7 @@
                         <br>
                         <p>Fill out the form below to apply for this position. Please note that only candidates selected for
                             an interview will be contacted.</p>
-                        <form class="contFormm" action="https://3d-cellular.com/apply" method="post" enctype="multipart/form-data">
+                        <form class="contFormm" action="#" method="post" enctype="multipart/form-data">
                               <span id="messageSection"></span>
                              
 
@@ -306,7 +315,7 @@
                             <label for="inputComments" class="col-sm-2 col-form-label"> 
                                 </label>
                                 <div class="col-sm-10 captcha">
-                                    <span><img src="/captcha/default?sxQSxLrw" ></span>
+                                    <span></span>
                                      <button type="button" class="btn btn-danger" class="reload" id="reload">
                                             &#x21bb;
                                         </button>
@@ -319,8 +328,7 @@
 
                                     <input id="captcha" type="text" class="form-control" placeholder="Enter Captcha" name="captcha" required>      
                                 </div>
-                            </div>
-                              <input type="hidden" name="_token" value="MckFpHoCpDcZpuZJLU44Jfzbt8OHa7EirJtQyPcB" autocomplete="off">                            <!--  <div class="mb-3 row">
+                            </div>                            <!--  <div class="mb-3 row">
                                 <div class="col-sm-12">
                                     <p>Type the characters you see in the picture below</p>
                                 </div>
@@ -398,20 +406,7 @@
             </div>
         </div>
 
-        <script type="text/javascript">
-            $(document).ready(function(e){
-                 $('#reload').click(function () {
-                $.ajax({
-                    method: 'GET',
-                   url: 'http://3d-cellular.com/reload-captcha',
-                    success: function (data) {
-                        $(".captcha span").html(data.captcha);
-                    }
-                });
-            });
-            });
-           
-                  </script>
+        
 
     </section>
     </main>
@@ -454,6 +449,8 @@
     </footer>
      <script src="/public/js/bootstrap.bundle.min.js"></script>
     <script src="/public/js/script.js"></script>
+    <script src="/public/js/form-config.js"></script>
+    <script src="/public/js/site-forms.js"></script>
         <script>
   function changeLanguage(select) {
         var selectedOption = select.value;
