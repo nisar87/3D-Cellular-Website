@@ -35,14 +35,6 @@ for f in sorted(ROOT.glob("*.html")):
     # jQuery: local 3.7.1 instead of the 2013 copy loaded from a third-party host
     t = t.replace('<script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>',
                   '<script src="/public/js/jquery-3.7.1.min.js"></script>')
-    # keep one <title> only (the last one wins, the first one is the stale original)
-    ts = list(re.finditer(r"<title>.*?</title>\s*", t, re.S))
-    if len(ts) > 1:
-        last = ts[-1].group(0).strip()
-        o, pos = t[:ts[0].start()] + last + "\n    ", ts[0].end()
-        for x in ts[1:]:
-            o += t[pos:x.start()]; pos = x.end()
-        t = o + t[pos:]
     # French pages were marked lang="en": correct that
     if f.stem in FRENCH:
         t = t.replace('<html lang="en">', '<html lang="fr">', 1)
