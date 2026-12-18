@@ -7,7 +7,7 @@ Set PUBLISHED = True once the company has approved the page.
 import re, pathlib, html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "deploy"
-PUBLISHED = False
+PUBLISHED = True
 
 PEOPLE = [  # name, (title en, title fr), group, (dept en, dept fr)
     ("Jeff Sajedi", ("President", "Président"), "lead", ("Leadership", "Direction")),
@@ -58,7 +58,38 @@ def build(i):
     s = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="%s">' % robots, s, count=1)
     (ROOT / t["file"]).write_text(s, encoding="utf-8")
 
+EN_ITEM = '<li><a href="/company-profile">Company Profile</a></li>'
+FR_NAV = re.compile(r'<li class="nav-item">\s*<a class="nav-link" href="/%C3%A0-propos-de-nous">\s*À propos de nous\s*</a>\s*</li>')
+FR_NEW = (
+    '<li class="nav-item">\n'
+    '                                        <a class="nav-link" href="/%C3%A0-propos-de-nous"> À propos de nous <span\n'
+    '                                                class="caret">\n'
+    '                                                <i class="fas fa-caret-down"></i>\n'
+    '                                            </span>\n'
+    '                                        </a>\n'
+    '                                        <i class="fas fa-caret-down"></i>\n'
+    '                                        <ul class="submenu">\n'
+    '                                            <li><a href="/%C3%A0-propos-de-nous">À propos de nous</a></li>\n'
+    '                                            <li><a href="/notre-equipe">Notre équipe</a></li>\n'
+    '                                        </ul>\n'
+    '                                    </li>')
+
+def add_menu_links():
+    n = 0
+    for f in sorted(ROOT.glob("*.html")):
+        s = f.read_text(encoding="utf-8")
+        t = s
+        if "/our-team" not in t and EN_ITEM in t:
+            t = t.replace(EN_ITEM, EN_ITEM + '\n                                            <li><a href="/our-team">Our Team</a></li>', 1)
+        if "/notre-equipe" not in t and FR_NAV.search(t):
+            t = FR_NAV.sub(lambda m: FR_NEW, t, count=1)
+        if t != s:
+            f.write_text(t, encoding="utf-8"); n += 1
+    return n
+
 if __name__ == "__main__":
     for i in (0, 1):
         build(i)
+    if PUBLISHED:
+        print("menu links added on %d pages" % add_menu_links())
     print("team pages built (published=%s)" % PUBLISHED)
