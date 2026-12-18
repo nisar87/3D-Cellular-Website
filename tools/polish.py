@@ -32,6 +32,8 @@ for f in sorted(ROOT.glob("*.html")):
     if "polish.css" not in t:
         t = t.replace('<link rel="stylesheet" href="/public/css/style.css">',
                       '<link rel="stylesheet" href="/public/css/style.css">\n    <link rel="stylesheet" href="/public/css/polish.css">', 1)
+    if "nav-active.js" not in t:
+        t = t.replace('<script src="/public/js/script.js"></script>', '<script src="/public/js/script.js"></script>\n    <script src="/public/js/nav-active.js"></script>', 1)
     # logo description
     alt = "3D Cellular" if lang_of(t) == "en" else "3D Cellular"
     t = t.replace('<img src="/public/images/logo.png" class="img-fluid" alt="">',
