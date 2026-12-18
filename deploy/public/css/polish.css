@@ -227,3 +227,6 @@ footer .navvfot ul li a:hover { color: #fff; text-decoration: none; box-shadow: 
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Address blocks use tiny inline sizes; bring them in line with the body text */
+.contentBox .contentLeft table td[style*="font-size:12px"] { font-size: 14px !important; line-height: 1.65; }
