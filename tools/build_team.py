@@ -31,11 +31,12 @@ def initials(name):
     p = name.split()
     return (p[0][0] + p[-1][0]).upper()
 
-def card(person, i):
+def card(person, i, n):
     name, title, _, dept = person
-    return ('<div class="team-card"><div class="team-avatar" aria-hidden="true">%s</div><div>'
-            '<h3>%s</h3><p class="team-role">%s</p><p class="team-dept">%s</p></div></div>'
-            % (initials(name), html.escape(name), html.escape(title[i]), html.escape(dept[i])))
+    return ('<div class="team-card" style="--i:%d"><div class="team-banner" aria-hidden="true"></div>'
+            '<div class="team-avatar" aria-hidden="true">%s</div>'
+            '<h3>%s</h3><p class="team-role">%s</p><p class="team-dept">%s</p></div>'
+            % (n, initials(name), html.escape(name), html.escape(title[i]), html.escape(dept[i])))
 
 def build(i):
     t = TEXT[i]
@@ -43,7 +44,7 @@ def build(i):
     body = ['<div class="contentLeft">', '<h2>%s</h2>' % t["h2"], '<p class="team-intro">%s</p>' % t["intro"]]
     for g in ("lead", "crew"):
         body.append('<h5 class="team-label">%s</h5><div class="team-grid %s">' % (t[g], g))
-        body += [card(p, i) for p in PEOPLE if p[2] == g]
+        body += [card(p, i, n) for n, p in enumerate([q for q in PEOPLE if q[2] == g])]
         body.append('</div>')
     body.append('</div>\n                </div>\n                <div class="col-lg-4">')
     s = re.sub(r'<div class="contentLeft">.*?</div>\s*</div>\s*<div class="col-lg-4">',

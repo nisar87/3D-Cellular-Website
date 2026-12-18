@@ -1,16 +1,39 @@
-.contentBox .contentLeft p.team-intro { margin-bottom: 18px; font-size: 14px; line-height: 21px; }
-.team-grid { display: grid; gap: 22px; margin: 0 0 30px; text-align: left; }
-.team-grid.lead { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.team-grid.crew { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.team-label { font-family: "Trebuchet MS"; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #367286; border-bottom: 1px solid #d9e3e7; padding-bottom: 8px; margin: 26px 0 18px; }
-.team-card { display: flex; align-items: center; gap: 18px; padding: 20px; background: #fff; border: 1px solid #dfe7ea; border-radius: 6px; box-shadow: 0 1px 3px rgba(14, 89, 114, .08); transition: box-shadow .2s, transform .2s; }
-.team-card:hover { box-shadow: 0 6px 16px rgba(14, 89, 114, .16); transform: translateY(-2px); }
-.team-avatar { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0e5972, #367286); color: #fff; font-family: "Trebuchet MS"; font-size: 26px; letter-spacing: 1px; }
-.team-card h3 { font-family: "Trebuchet MS"; font-size: 18px; line-height: 22px; font-weight: normal; color: #0e5972; margin: 0 0 4px; }
-.contentBox .contentLeft .team-card p { margin: 0 0 3px; text-align: left; cursor: default; }
-.team-card .team-role, .team-card h3, .team-card .team-dept { text-transform: none; }
-.team-card .team-role { font-family: "Trebuchet MS"; font-size: 13px; line-height: 18px; color: #424242; margin: 0 0 2px; }
-.team-card .team-dept { font-family: "Trebuchet MS"; font-size: 12px; color: #a4a4a4; margin: 0; }
+/* Our Team page. Colours follow the site: teal #0e5972 / #367286, logo red #c4262e. */
+.contentBox .contentLeft p.team-intro { font-size: 15px; line-height: 24px; color: #424242; text-align: left; margin: -6px 0 6px; max-width: 560px; }
+.contentBox .contentLeft h5.team-label { display: flex; align-items: center; gap: 10px; font-family: "Trebuchet MS"; font-size: 13px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: #367286; margin: 30px 0 18px; text-align: left; }
+.contentBox .contentLeft h5.team-label::before { content: ""; width: 4px; height: 18px; border-radius: 2px; background: #c4262e; }
+.contentBox .contentLeft h5.team-label::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, #cfdde2, transparent); }
+
+.team-grid { display: grid; gap: 22px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 12px; }
+
+.team-card { position: relative; overflow: hidden; background: #fff; border: 1px solid #dbe6ea; border-radius: 10px; padding: 0 18px 22px; text-align: center; box-shadow: 0 2px 8px rgba(14, 89, 114, .08); transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; animation: team-rise .6s ease both; animation-delay: calc(var(--i, 0) * 90ms); }
+.team-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; z-index: 3; background: #c4262e; transform: scaleX(0); transform-origin: left; transition: transform .35s ease; }
+.team-card:hover, .team-card:focus-within { transform: translateY(-5px); border-color: #b9ced6; box-shadow: 0 14px 28px rgba(14, 89, 114, .18); }
+.team-card:hover::before, .team-card:focus-within::before { transform: scaleX(1); }
+
+.team-banner { position: relative; height: 72px; margin: 0 -18px; overflow: hidden; background: linear-gradient(120deg, #0b3f55 0%, #0e5972 55%, #367286 100%); }
+.team-banner::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255, 255, 255, .22) 1px, transparent 1.6px); background-size: 14px 14px; opacity: .7; }
+.team-banner::after { content: ""; position: absolute; top: 0; bottom: 0; width: 45%; left: -60%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .22), transparent); transition: left .7s ease; }
+.team-card:hover .team-banner::after { left: 120%; }
+
+.team-avatar { position: relative; z-index: 1; isolation: isolate; width: 84px; height: 84px; margin: -42px auto 14px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(145deg, #0e5972, #367286); border: 4px solid #fff; box-shadow: 0 4px 10px rgba(14, 89, 114, .3); color: #fff; font-family: "Trebuchet MS"; font-size: 27px; letter-spacing: 1px; }
+.team-avatar::before { content: ""; position: absolute; inset: -8px; z-index: -1; border-radius: 50%; background: conic-gradient(#c4262e, #367286, #0e5972, #c4262e); transition: transform .9s ease; }
+.team-card:hover .team-avatar::before { transform: rotate(180deg); }
+
+.contentBox .contentLeft .team-card h3 { font-family: "Trebuchet MS"; font-size: 19px; line-height: 24px; font-weight: bold; text-transform: none; color: #0e5972; margin: 0 0 8px; text-align: center; }
+.contentBox .contentLeft .team-card p { margin: 0; text-align: center; cursor: default; }
+.contentBox .contentLeft .team-card .team-role { display: inline-block; padding: 5px 14px; border-radius: 20px; background: #e8f1f4; color: #0e5972; font-family: "Trebuchet MS"; font-size: 12px; line-height: 16px; font-weight: bold; text-transform: none; }
+.contentBox .contentLeft .team-card .team-dept { margin-top: 10px; font-family: "Trebuchet MS"; font-size: 11px; line-height: 14px; letter-spacing: 1.5px; text-transform: uppercase; color: #8a9a9f; }
+
+/* Leadership cards are larger */
+.team-grid.lead .team-banner { height: 88px; }
+.team-grid.lead .team-avatar { width: 100px; height: 100px; margin-top: -50px; font-size: 32px; }
+.contentBox .contentLeft .team-grid.lead .team-card h3 { font-size: 22px; line-height: 27px; }
+
+@keyframes team-rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .team-card, .team-card *, .team-card::before { animation: none !important; transition: none !important; }
+}
 @media (max-width: 575px) {
-  .team-grid.lead, .team-grid.crew { grid-template-columns: 1fr; }
+  .team-grid { grid-template-columns: 1fr; }
 }
