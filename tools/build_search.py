@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "deploy"
 FRENCH = {"accueil", "nous-contacter", "produits", "service", "soutien", "à-propos-de-nous", "recherche"}
-SKIP = {"search", "recherche", "index"}  # index.html is identical to home.html
+SKIP = {"search", "recherche", "index", "our-team", "notre-equipe"}  # index.html is identical to home.html
 
 PLACEHOLDER_COMMENT = "<!-- resources/views/common/search_box.blade.php -->"
 
