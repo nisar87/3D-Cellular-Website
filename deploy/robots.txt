@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /search
+Disallow: /recherche
+
+Sitemap: https://3d-cellular.com/sitemap.xml

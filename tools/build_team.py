@@ -49,6 +49,7 @@ def build(i):
     body.append('</div>\n                </div>\n                <div class="col-lg-4">')
     s = re.sub(r'<div class="contentLeft">.*?</div>\s*</div>\s*<div class="col-lg-4">',
                lambda m: "\n".join(body), s, count=1, flags=re.S)
+    s = re.sub(r"    <!-- seo-extras -->.*?(?=</head>)", "", s, flags=re.S)  # polish.py adds the right ones
     titles = list(re.finditer(r"<title>.*?</title>", s))
     last = titles[-1]
     s = s[:last.start()] + "<title>%s</title>" % t["title"] + s[last.end():]
